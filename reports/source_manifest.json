@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-05",
+  "eefp_commit": "c87113e7ab5a5813d0dc3c0c251bb77c859f52c0",
+  "pinned_archive_contents_equal": true,
+  "sources": [
+    {
+      "file": "data\\raw\\eefp.zip",
+      "url": "https://github.com/gmum/rethinking-calibration-for-eenns",
+      "sha256": "8a056a3de29583328bf380d5984d2d0d0ee49748dd7b4796b92a3246e5ca33ac",
+      "bytes": 145862,
+      "license": "MIT"
+    },
+    {
+      "file": "data\\raw\\eefp.pdf",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kubaty26a/kubaty26a.pdf",
+      "sha256": "27ade37f061fc7be2c292be273e30da01ebef76283faeaa1647e8372c49a3641",
+      "bytes": 587430,
+      "license": "CC-BY-4.0 per official README"
+    },
+    {
+      "file": "data\\raw\\cic.pdf",
+      "url": "https://mdpi-res.com/d_attachment/stats/stats-09-00109/article_deploy/stats-09-00109.pdf",
+      "sha256": "e8ae2c6e13cf1bee44aef53f03ae9a1e0e82fd1924e38d3c576c8d2bed6d4bd0",
+      "bytes": 364576,
+      "license": "CC-BY-4.0; publisher static version of record"
+    },
+    {
+      "file": "data\\raw\\uci_har.zip",
+      "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+      "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+      "bytes": 61005872,
+      "license": "Repository page displays CC-BY-4.0; original archive README prohibits commercial use. Discrepancy unresolved; research use only; preserve attribution."
+    },
+    {
+      "file": "data\\raw\\wisdm.tar.gz",
+      "url": "https://www.cis.fordham.edu/wisdm/includes/datasets/latest/WISDM_ar_latest.tar.gz",
+      "sha256": "e573791269aab4a629721cf04b6031b7cbf8e14261cd2bc86e65887a2bc592d7",
+      "bytes": 11404612,
+      "license": "Public research release; cite paper and preserve readme; no SPDX license inferred"
+    },
+    {
+      "file": "data\\raw\\motionsense_A_DeviceMotion_data.zip",
+      "url": "https://raw.githubusercontent.com/mmalekzadeh/motion-sense/master/data/A_DeviceMotion_data.zip",
+      "sha256": "bc632abddbb1e92db31daa7b740710bc8f756f90febe385e6f1dc32ff8d92285",
+      "bytes": 73696396,
+      "license": "MIT (official repository LICENSE)",
+      "repository": "https://github.com/mmalekzadeh/motion-sense",
+      "commit": "261cb0d60611a049ab38127738e42cc510ed50f4",
+      "license_file": "docs/data_terms/MotionSense_LICENSE.txt"
+    }
+  ]
+}

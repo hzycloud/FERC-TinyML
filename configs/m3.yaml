@@ -1,0 +1,8 @@
+dataset: uci_har
+seeds: [42, 43, 44, 45, 46]
+training_config: configs/experiment.yaml
+m2_config: configs/m2.yaml
+bootstrap_replications: 2000
+bootstrap_seed: 20261105
+min_positive_seed_fraction: 0.80
+max_accuracy_drop: 0.01

@@ -1,0 +1,13 @@
+{
+  "status": "PROSPECTIVE_PROTOCOL_FROZEN_BEFORE_P15_EXPERIMENTS",
+  "date": "2026-11-19",
+  "protocol_commit": "c8eb453",
+  "protocol_sha256": "8c41f1d743a6d996b5bb58a66db544f596841ead4a776cf3ca9b785fa67bd109",
+  "config_sha256": "6237a43c9afc186198ca0c1c4c82d03d3513c6c20868214a81dd973106f6645e",
+  "retrospective_preregistration_claim": false,
+  "historical_test_exposure_removed": false,
+  "algorithm_optimization_after_p15_allowed": false,
+  "review_fixes": ["operation ledger", "five-family deployment roster", "historical manifest pins", "unclipped Q15 coefficient rounding"],
+  "baseline_tests": {"command": ".venv/Scripts/python.exe -m pytest -q", "exit_code": 0, "passed": 425, "warnings": 175},
+  "initial_red_test": {"command": ".venv/Scripts/python.exe -m pytest tests/test_p15_routing.py -q", "exit_code": 1, "reason": "new p15_routing module not implemented"}
+}

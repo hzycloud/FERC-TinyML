@@ -1,0 +1,90 @@
+dataset: harth
+seed: 20261113
+window: 128
+stride: 64
+classes: 6
+task:
+  codes:
+  - 1
+  - 2
+  - 4
+  - 5
+  - 6
+  - 7
+  labels:
+  - walking
+  - running
+  - upstairs
+  - downstairs
+  - standing
+  - sitting
+  channels:
+  - back_x
+  - back_y
+  - back_z
+  - thigh_x
+  - thigh_y
+  - thigh_z
+  hz: 50
+source:
+  path: data/raw/harth_v2.zip
+  url: https://codeload.github.com/ntnu-ai-lab/harth-ml-experiments/zip/dad2cfbe89a26f72f19770419469ac037de200df
+  license: MIT (author repository; no CC-BY claim for v2.0)
+  revision: dad2cfbe89a26f72f19770419469ac037de200df
+  sha256: 102bcb1378da15fb96de3a12426a4ae2924ccd05338161cfd4a37a07bb373433
+output: data/prepared/harth
+subject_split: &id001
+  train:
+  - 8
+  - 9
+  - 10
+  - 12
+  - 14
+  - 15
+  - 16
+  - 21
+  - 23
+  - 24
+  - 26
+  - 28
+  - 33
+  - 34
+  - 36
+  router_fit:
+  - 19
+  - 27
+  pilot:
+  - 17
+  - 32
+  model_select:
+  - 6
+  - 20
+  cp_cal:
+  - 22
+  - 37
+  cic_cal:
+  - 29
+  - 31
+  test:
+  - 13
+  - 18
+  - 25
+  - 30
+  - 35
+  - 38
+training_config: configs/experiment_harth.yaml
+m2_config: configs/m2_harth.yaml
+seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+protocol_overrides:
+  roles: *id001
+bootstrap_replications: 2000
+bootstrap_seed: 20261113
+min_positive_seed_fraction: 0.8
+max_accuracy_drop: 0.01
+hhar_fold: null
+reporting_rule: Retain every outcome; no test-driven dataset filtering

@@ -1,0 +1,315 @@
+{
+  "status": "FROZEN_BEFORE_TEST",
+  "scope": "Q15 complete EEFP-CIC firmware policy",
+  "source_p2_run": "m5-motionsense-five-seed-p2-s42",
+  "source_m2_run": "m5-motionsense-five-seed-m2-s42",
+  "source_frozen_policy_sha256": "8377c558460636233d08d5ff85b11a4cc038479a9c68d5096b35cd574c9695f8",
+  "source_thresholds_sha256": "402b319fff7b9c3752b7e2379ffcd8852e212b01535e8ec1673dab60cd14e5e5",
+  "costs_macs": [
+    23088,
+    43664,
+    74528
+  ],
+  "per_sample_budget_macs": 74528,
+  "qhats_q15": [
+    26922,
+    30079,
+    31734
+  ],
+  "base_route_threshold_q15": 16384,
+  "corrected_route_threshold_q15": 19661,
+  "correction_scale_q15": 8192,
+  "corrector_weights_q15": [
+    [
+      53762,
+      44777,
+      14311,
+      9830,
+      -27555,
+      -58182,
+      -5318,
+      -11192,
+      -7978
+    ],
+    [
+      59368,
+      39025,
+      23632,
+      13643,
+      -54071,
+      -50599,
+      -13434,
+      -13611,
+      -20324
+    ]
+  ],
+  "corrector_biases_q15": [
+    -25620,
+    -12441
+  ],
+  "risk_weights_q15": [
+    63656,
+    64896,
+    51021,
+    3096,
+    -28912,
+    -44456,
+    23109,
+    -19832,
+    -17751,
+    -19454,
+    -12740,
+    -7605
+  ],
+  "risk_bias_q15": -12856,
+  "evidence_scales_q15": [
+    4273,
+    13510,
+    52610
+  ],
+  "cic_candidates_logit_q15": {
+    "base": [
+      -68347,
+      -47972,
+      -47470,
+      -45044,
+      -39569,
+      -21219,
+      -9370,
+      4342,
+      25091
+    ],
+    "corrected": [
+      -68347,
+      -47972,
+      -47470,
+      -45044,
+      -39569,
+      -19419,
+      -9357,
+      5343,
+      23883
+    ]
+  },
+  "cic_calibration": {
+    "base": {
+      "method": "cp",
+      "risk": 0.1,
+      "delta": 0.05,
+      "candidate_thresholds": [
+        -68347.0,
+        -47972.0,
+        -47470.0,
+        -45044.0,
+        -39569.0,
+        -21219.0,
+        -9370.0,
+        4342.0,
+        25091.0
+      ],
+      "threshold": 25091.0,
+      "null": false,
+      "calibrated_index": 8,
+      "stopped_index": null,
+      "steps": [
+        {
+          "index": 0,
+          "threshold": -68347.0,
+          "n": 227,
+          "m": 0,
+          "empirical_risk": 0.0,
+          "upper_bound": 0.01311035910889024,
+          "certified": true
+        },
+        {
+          "index": 1,
+          "threshold": -47972.0,
+          "n": 400,
+          "m": 1,
+          "empirical_risk": 0.0025,
+          "upper_bound": 0.01180430445398703,
+          "certified": true
+        },
+        {
+          "index": 2,
+          "threshold": -47470.0,
+          "n": 405,
+          "m": 1,
+          "empirical_risk": 0.0024691358024691358,
+          "upper_bound": 0.011659245545583733,
+          "certified": true
+        },
+        {
+          "index": 3,
+          "threshold": -45044.0,
+          "n": 545,
+          "m": 1,
+          "empirical_risk": 0.001834862385321101,
+          "upper_bound": 0.0086744985478509,
+          "certified": true
+        },
+        {
+          "index": 4,
+          "threshold": -39569.0,
+          "n": 813,
+          "m": 3,
+          "empirical_risk": 0.0036900369003690036,
+          "upper_bound": 0.009509243129432623,
+          "certified": true
+        },
+        {
+          "index": 5,
+          "threshold": -21219.0,
+          "n": 1121,
+          "m": 4,
+          "empirical_risk": 0.003568242640499554,
+          "upper_bound": 0.00814673897709622,
+          "certified": true
+        },
+        {
+          "index": 6,
+          "threshold": -9370.0,
+          "n": 1194,
+          "m": 8,
+          "empirical_risk": 0.006700167504187605,
+          "upper_bound": 0.012056755291746294,
+          "certified": true
+        },
+        {
+          "index": 7,
+          "threshold": 4342.0,
+          "n": 1267,
+          "m": 13,
+          "empirical_risk": 0.010260457774269928,
+          "upper_bound": 0.01626361461128719,
+          "certified": true
+        },
+        {
+          "index": 8,
+          "threshold": 25091.0,
+          "n": 1449,
+          "m": 34,
+          "empirical_risk": 0.023464458247066944,
+          "upper_bound": 0.03111740902227838,
+          "certified": true
+        }
+      ],
+      "evaluated_candidates": 9,
+      "acceptance_count": 1449,
+      "iid_certificate_scope": "Requires IID calibration and deployment pairs"
+    },
+    "corrected": {
+      "method": "cp",
+      "risk": 0.1,
+      "delta": 0.05,
+      "candidate_thresholds": [
+        -68347.0,
+        -47972.0,
+        -47470.0,
+        -45044.0,
+        -39569.0,
+        -19419.0,
+        -9357.0,
+        5343.0,
+        23883.0
+      ],
+      "threshold": 23883.0,
+      "null": false,
+      "calibrated_index": 8,
+      "stopped_index": null,
+      "steps": [
+        {
+          "index": 0,
+          "threshold": -68347.0,
+          "n": 226,
+          "m": 0,
+          "empirical_risk": 0.0,
+          "upper_bound": 0.013167985923235872,
+          "certified": true
+        },
+        {
+          "index": 1,
+          "threshold": -47972.0,
+          "n": 401,
+          "m": 1,
+          "empirical_risk": 0.0024937655860349127,
+          "upper_bound": 0.011775004630981814,
+          "certified": true
+        },
+        {
+          "index": 2,
+          "threshold": -47470.0,
+          "n": 406,
+          "m": 1,
+          "empirical_risk": 0.0024630541871921183,
+          "upper_bound": 0.011630660529552245,
+          "certified": true
+        },
+        {
+          "index": 3,
+          "threshold": -45044.0,
+          "n": 547,
+          "m": 1,
+          "empirical_risk": 0.0018281535648994515,
+          "upper_bound": 0.008642890415340058,
+          "certified": true
+        },
+        {
+          "index": 4,
+          "threshold": -39569.0,
+          "n": 814,
+          "m": 3,
+          "empirical_risk": 0.0036855036855036856,
+          "upper_bound": 0.009497595144617624,
+          "certified": true
+        },
+        {
+          "index": 5,
+          "threshold": -19419.0,
+          "n": 1122,
+          "m": 3,
+          "empirical_risk": 0.00267379679144385,
+          "upper_bound": 0.0068959403213180795,
+          "certified": true
+        },
+        {
+          "index": 6,
+          "threshold": -9357.0,
+          "n": 1180,
+          "m": 7,
+          "empirical_risk": 0.005932203389830509,
+          "upper_bound": 0.011113453687952534,
+          "certified": true
+        },
+        {
+          "index": 7,
+          "threshold": 5343.0,
+          "n": 1263,
+          "m": 13,
+          "empirical_risk": 0.010292953285827395,
+          "upper_bound": 0.016314965545898473,
+          "certified": true
+        },
+        {
+          "index": 8,
+          "threshold": 23883.0,
+          "n": 1443,
+          "m": 36,
+          "empirical_risk": 0.02494802494802495,
+          "upper_bound": 0.032813585922674714,
+          "certified": true
+        }
+      ],
+      "evaluated_candidates": 9,
+      "acceptance_count": 1443,
+      "iid_certificate_scope": "Requires IID calibration and deployment pairs"
+    }
+  },
+  "cic_thresholds_logit_q15": {
+    "base": 25091.0,
+    "corrected": 23883.0
+  },
+  "eefp_active": true,
+  "risk_certificate": false,
+  "statistical_guarantee_applicable_to_har": false
+}

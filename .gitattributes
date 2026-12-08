@@ -1,0 +1,23 @@
+# Preserve original source terms and captured logs, including their whitespace.
+*.py whitespace=cr-at-eol
+/papers/** text eol=lf
+/papers/**/*.pdf -text
+/papers/**/*.png -text
+/reports/results_summary.md text eol=lf
+/docs/paper_contributions_draft.md text eol=lf
+docs/data_terms/* -text -whitespace
+reports/*.log -whitespace
+reports/**/*.log -whitespace
+reports/*.json -whitespace
+reports/**/*.json -whitespace
+figures/*.svg -whitespace
+figures/**/*.svg -whitespace
+papers/figures/*.svg -whitespace
+papers/figures/manuscript/*.svg -whitespace
+
+# Raw diagnostic captures retain native line endings and error formatting.
+/reports/ina226_bringup_logs/*.log -text -whitespace
+/reports/ina226_zero_check_logs/*.log -text -whitespace
+/reports/p7_selected_deploy_logs/*.log -text -whitespace
+/reports/p7_selected_replay_logs/*.log -text -whitespace
+/reports/p8_selected_device_logs/*.log -text -whitespace

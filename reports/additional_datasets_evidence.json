@@ -1,0 +1,90 @@
+{
+  "status": "COMPLETED_ADDITIONAL_DATASET_EXPERIMENTS",
+  "date_local": "2026-11-12",
+  "source_commit": "417839eb80f1ee0bddd7b2246b41db3ef6202b9b",
+  "working_tree_dirty": true,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "datasets": {
+    "pamap2": {
+      "source_url": "https://archive.ics.uci.edu/static/public/231/pamap2%2Bphysical%2Bactivity%2Bmonitoring.zip",
+      "source_sha256": "76b3580bd5a804121f507717cb498c66a312ef5c774f4a78ac470e6558add352",
+      "doi": "https://doi.org/10.24432/C5NW2H",
+      "license": "CC-BY-4.0",
+      "raw_subjects": "101-108; 109 excluded because selected activities are absent",
+      "test_subjects": [107, 108],
+      "channels": "hand, chest and ankle tri-axial acceleration",
+      "source_sampling_rate_hz": 100,
+      "target_sampling_rate_hz": 50,
+      "window": 128,
+      "stride": 64,
+      "windows": 4772,
+      "test_windows": 1168,
+      "prepared_sha256": "a2d425969da5f4bfee0f7e94be2ee868e0cd253474514994b5ca54ae559482e3",
+      "status": "FAIL_PAMAP2_STABILITY",
+      "eefp_active_seeds": 3,
+      "eefp_fallback_seeds": 2,
+      "b2_acceptance_mean": 0.182534,
+      "b2_selective_risk_mean": 0.041016,
+      "p_acceptance_mean": 0.183048,
+      "p_selective_risk_mean": 0.042825,
+      "cic_nonnull_seeds": 5,
+      "nonzero_test_acceptance_seeds": 3,
+      "interpretation": "Supporting positive transfer for the CIC gate, but no stable EEFP or P-over-B2 gain."
+    },
+    "mhealth": {
+      "source_url": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+      "source_sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+      "doi": "https://doi.org/10.24432/C5TW22",
+      "license": "CC-BY-4.0",
+      "subjects": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "test_subjects": [8, 9, 10],
+      "channels": "chest, left-ankle and right-arm tri-axial acceleration",
+      "sampling_rate_hz": 50,
+      "window": 128,
+      "stride": 64,
+      "windows": 2773,
+      "test_windows": 816,
+      "prepared_sha256": "a73b0b27fcd88cec089d7226726e01e523b85d0a77a93ddf9a5b99833933da30",
+      "status": "FAIL_MHEALTH_STABILITY",
+      "eefp_active_seeds": 1,
+      "eefp_fallback_seeds": 4,
+      "b2_acceptance_mean": 0.0,
+      "b2_selective_risk_mean": null,
+      "p_acceptance_mean": 0.0,
+      "p_selective_risk_mean": null,
+      "cic_null_seeds": 5,
+      "interpretation": "Retained negative boundary; no CIC threshold was certified in any seed."
+    }
+  },
+  "artifacts": {
+    "pamap2_five_seed_log": "reports/m6_pamap2_five_seed.log",
+    "mhealth_five_seed_log": "reports/m6_mhealth_five_seed.log",
+    "pamap2_summary": "reports/m6_pamap2_five_seed_summary.json",
+    "mhealth_summary": "reports/m6_mhealth_five_seed_summary.json",
+    "pamap2_seed_metrics": "reports/m6_pamap2_five_seed_seed_metrics.csv",
+    "mhealth_seed_metrics": "reports/m6_mhealth_five_seed_seed_metrics.csv",
+    "pamap2_summary_sha256": "2f61a6f132d18033536182f64a1e9d3c330bbed8a3ec07cf349797f71762056d",
+    "mhealth_summary_sha256": "14277b994d6385fbb9f15b49c00df854c8733febf5851fa2e0b506dc6c4a75e0",
+    "pamap2_log_sha256": "1ea8e275c3199c5abbdf9fe3342b5fcd53467c7db71bc9f45eba3a8f2409f102",
+    "mhealth_log_sha256": "13ea1489e5a89055ceb1c619115f98c1dfae4cf97a4c9d44c528f7d9e7f069bd"
+  },
+  "verification": {
+    "focused_data_tests": "14 passed",
+    "full_test_suite": "224 passed, 161 existing warnings",
+    "subject_disjoint": true,
+    "cross_split_exact_block_matches": 0,
+    "formal_iid_guarantee_on_windows": false
+  },
+  "boundaries": {
+    "dataset_pooling": false,
+    "iid_risk_guarantee_on_windows": false,
+    "energy": "NOT_MEASURED",
+    "selection_rule": "All positive and negative datasets retained; no test-driven dataset filtering."
+  }
+}

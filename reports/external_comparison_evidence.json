@@ -1,0 +1,27 @@
+{
+  "status": "PASS_EXTERNAL_EVIDENCE_ARCHIVED",
+  "source_commit": "28207a7a25fd28d376cd6b3c109296384e757249",
+  "working_tree_dirty_at_run": false,
+  "command": [
+    "scripts/run_external_comparison.py"
+  ],
+  "exit_code": 0,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "method_classes_executed": 5,
+  "risk_certificate_applicable_to_har": false,
+  "hardware_status": "NOT_MEASURED",
+  "energy": "NOT_MEASURED",
+  "artifact_sha256": {
+    "result_summary": "2f77e54c4980a5ac46d7773c5d6ff02b6a622de42b8a7e14df0a47de2f500882",
+    "report": "6ff301c964428df708a362802844e9f36046c69581b2f576754566d38586dc81",
+    "figure_svg": "e1a349612a15278a22f6e64e5290b0579451f925aef0c96993f20b6d382a8272",
+    "figure_png": "735f968fc89f0c24b6a1ee699c5030c79de0f57681b6d883b198e1f7f77fdaa1",
+    "run_log": "23d1cc4e7ec7a3b424be7b41737ada13e89c72660439e0860a078c66de878815"
+  }
+}

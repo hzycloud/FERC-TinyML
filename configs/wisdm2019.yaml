@@ -1,0 +1,105 @@
+dataset: wisdm2019
+seed: 20261113
+window: 128
+stride: 64
+classes: 5
+task:
+  codes:
+  - A
+  - B
+  - C
+  - D
+  - E
+  labels:
+  - walking
+  - jogging
+  - stairs
+  - sitting
+  - standing
+  channels:
+  - phone_acc_x
+  - phone_acc_y
+  - phone_acc_z
+  hz: 20
+source:
+  path: data/raw/wisdm2019.zip
+  url: https://archive.ics.uci.edu/static/public/507/wisdm+smartphone+and+smartwatch+activity+and+biometrics+dataset.zip
+  license: CC-BY-4.0
+  revision: 10.24432/C5HK59
+  sha256: 6e0147f181d8f5275918db65eeb9dc842a0185d37cb6b2f30cbf74ee6e205469
+output: data/prepared/wisdm2019
+subject_split: &id001
+  train:
+  - 1600
+  - 1602
+  - 1603
+  - 1604
+  - 1606
+  - 1607
+  - 1608
+  - 1615
+  - 1618
+  - 1620
+  - 1623
+  - 1624
+  - 1633
+  - 1635
+  - 1638
+  - 1639
+  - 1644
+  - 1645
+  - 1646
+  - 1648
+  - 1650
+  router_fit:
+  - 1619
+  - 1622
+  - 1630
+  - 1631
+  pilot:
+  - 1614
+  - 1625
+  - 1627
+  - 1634
+  model_select:
+  - 1610
+  - 1617
+  - 1636
+  - 1647
+  cp_cal:
+  - 1613
+  - 1628
+  - 1642
+  - 1649
+  cic_cal:
+  - 1612
+  - 1621
+  - 1641
+  - 1643
+  test:
+  - 1601
+  - 1605
+  - 1609
+  - 1611
+  - 1616
+  - 1626
+  - 1629
+  - 1632
+  - 1637
+  - 1640
+training_config: configs/experiment_wisdm2019.yaml
+m2_config: configs/m2_wisdm2019.yaml
+seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+protocol_overrides:
+  roles: *id001
+bootstrap_replications: 2000
+bootstrap_seed: 20261113
+min_positive_seed_fraction: 0.8
+max_accuracy_drop: 0.01
+hhar_fold: null
+reporting_rule: Retain every outcome; no test-driven dataset filtering

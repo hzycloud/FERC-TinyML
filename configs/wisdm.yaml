@@ -1,0 +1,10 @@
+dataset: wisdm
+seed: 42
+window: 128
+stride: 64
+max_gap_ns: 150000000
+source:
+  url: https://www.cis.fordham.edu/wisdm/includes/datasets/latest/WISDM_ar_latest.tar.gz
+  path: data/raw/wisdm.tar.gz
+  sha256: e573791269aab4a629721cf04b6031b7cbf8e14261cd2bc86e65887a2bc592d7
+output: data/prepared/wisdm

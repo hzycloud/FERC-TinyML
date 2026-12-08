@@ -1,0 +1,19 @@
+MHEALTH (Mobile HEALTH) Dataset
+
+Source:
+https://archive.ics.uci.edu/dataset/319/mhealth+dataset
+
+DOI:
+https://doi.org/10.24432/C5TW22
+
+License shown by UCI at retrieval:
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Attribution:
+Banos, O., Garcia, R., Holgado-Terriza, J. A., Damas, M., Pomares, H.,
+Rojas, I., Saez, A. and Villalonga, C. mHealthDroid: a novel framework for
+agile development of mobile health applications. IWAAL 2014.
+
+The official archive is not redistributed in this repository. The experiment
+uses chest, ankle and arm tri-axial acceleration at 50 Hz and activity IDs
+1 through 6. Null-labelled rows are excluded.

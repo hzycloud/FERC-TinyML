@@ -1,0 +1,76 @@
+{
+  "stage": "Q15_COMPLETE_POLICY_EXPORT",
+  "freeze_sha256": "939c522563f65477cf48e0c88ca859380a0a8fc61f63526c620e8d2f4606a7e1",
+  "test_windows": 4698,
+  "test_metrics": {
+    "B0": {
+      "accuracy": 0.862281822051937,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.13771817794806301,
+      "accepted_samples": 4698,
+      "accepted_errors": 647,
+      "exit_counts": [
+        3239,
+        1017,
+        442
+      ],
+      "mean_backbone_macs": 32381.799914857387,
+      "mean_score_calls": 1.3105576841209026,
+      "cic_threshold_q15_logit": null
+    },
+    "B1": {
+      "accuracy": 0.86504895700298,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.13495104299702002,
+      "accepted_samples": 4698,
+      "accepted_errors": 634,
+      "exit_counts": [
+        3337,
+        872,
+        489
+      ],
+      "mean_backbone_macs": 32261.35717326522,
+      "mean_score_calls": 1.2896977437207322,
+      "cic_threshold_q15_logit": null
+    },
+    "B2": {
+      "accuracy": 0.862281822051937,
+      "acceptance_rate": 0.8397190293742018,
+      "selective_risk": 0.0697084917617237,
+      "accepted_samples": 3945,
+      "accepted_errors": 275,
+      "exit_counts": [
+        3239,
+        1017,
+        442
+      ],
+      "mean_backbone_macs": 32381.799914857387,
+      "mean_score_calls": 1.3105576841209026,
+      "cic_threshold_q15_logit": 25091.0
+    },
+    "P": {
+      "accuracy": 0.86504895700298,
+      "acceptance_rate": 0.8463175819497658,
+      "selective_risk": 0.07595573440643863,
+      "accepted_samples": 3976,
+      "accepted_errors": 302,
+      "exit_counts": [
+        3337,
+        872,
+        489
+      ],
+      "mean_backbone_macs": 32261.35717326522,
+      "mean_score_calls": 1.2896977437207322,
+      "cic_threshold_q15_logit": 23883.0
+    }
+  },
+  "fixed_vs_float_test_comparison": {
+    "base_exit_agreement": 0.9980842911877394,
+    "corrected_exit_agreement": 0.9929757343550447,
+    "B2_acceptance_agreement": 0.9927628778203491,
+    "P_acceptance_agreement": 0.9914857386121754
+  },
+  "paper_final_eligible": false,
+  "risk_certificate": false,
+  "statistical_guarantee_applicable_to_har": false
+}

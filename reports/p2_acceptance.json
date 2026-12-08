@@ -1,0 +1,596 @@
+{
+  "status": "PASS_P2_HOST_DEVELOPMENT",
+  "code_commit": "2f5e780449b1acfbac1f75d3edbe59c54fd94ee5",
+  "seed": 42,
+  "same_seed_training_losses_exact": true,
+  "same_seed_select_outputs_exact": true,
+  "source_snapshot_contents_exact": true,
+  "final_test_evaluated": false,
+  "hardware_status": "NOT_MEASURED",
+  "runs": [
+    {
+      "path": "D:\\work\\FERC_TinyML\\results\\p2-20261104T132220721690Z-s42",
+      "manifest_sha256": "425b54f1019cdf4c8fb2f15265714aa24ea5aaef3c42896fce13da3c6a3d023d",
+      "manifest": {
+        "status": "COMPLETED",
+        "run_id": "p2-20261104T132220721690Z-s42",
+        "seed": 42,
+        "commit": "2f5e780449b1acfbac1f75d3edbe59c54fd94ee5",
+        "working_tree_dirty": false,
+        "command": [
+          "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+          "train",
+          "--config",
+          "configs/experiment.yaml",
+          "--seed",
+          "42"
+        ],
+        "config": {
+          "prepared": "data/prepared/uci_har",
+          "results": "results",
+          "channels": [
+            8,
+            16,
+            24
+          ],
+          "classes": 6,
+          "window": 128,
+          "float_epochs": 12,
+          "qat_epochs": 6,
+          "batch_size": 128,
+          "learning_rate": 0.003,
+          "qat_learning_rate": 0.0005,
+          "threads": 2,
+          "backend": "onednn",
+          "confidence_threshold": 0.8,
+          "mass_threshold": 0.4,
+          "budget_exit": 1
+        },
+        "source_manifest": {
+          "dataset": "uci_har",
+          "seed": 42,
+          "config": {
+            "dataset": "uci_har",
+            "seed": 42,
+            "source": {
+              "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+              "path": "data/raw/uci_har.zip",
+              "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+            },
+            "output": "data/prepared/uci_har"
+          },
+          "source_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+          "artifact_sha256": "b4e8d79b8526ad7236cba329334cf445c0d2c4998e85dcc4289bdcaf94fc2353",
+          "shape": [
+            10299,
+            9,
+            128
+          ],
+          "subject_split": {
+            "train": [
+              1,
+              6,
+              11,
+              14,
+              16,
+              17,
+              21,
+              23,
+              25,
+              26,
+              27,
+              30
+            ],
+            "router_fit": [
+              8,
+              19,
+              29
+            ],
+            "model_select": [
+              5,
+              7,
+              28
+            ],
+            "cic_cal": [
+              3,
+              15,
+              22
+            ],
+            "test": [
+              2,
+              4,
+              9,
+              10,
+              12,
+              13,
+              18,
+              20,
+              24
+            ]
+          },
+          "audit": {
+            "cross_split_block_matches": 0,
+            "within_split_repeated_blocks": 9442,
+            "block_length": 64,
+            "block_starts": [
+              0,
+              64
+            ],
+            "subject_disjoint": true,
+            "scope": "Exact aligned boundary-block diagnostic; not an IID certificate"
+          },
+          "normalization_fit": "train only",
+          "parse_report": null,
+          "counts": {
+            "train": 4385,
+            "router_fit": 985,
+            "model_select": 992,
+            "cic_cal": 990,
+            "test": 2947
+          },
+          "class_counts": {
+            "train": [
+              748,
+              645,
+              594,
+              770,
+              817,
+              811
+            ],
+            "router_fit": [
+              153,
+              130,
+              125,
+              179,
+              192,
+              206
+            ],
+            "model_select": [
+              167,
+              149,
+              140,
+              164,
+              188,
+              184
+            ],
+            "cic_cal": [
+              158,
+              149,
+              127,
+              173,
+              177,
+              206
+            ],
+            "test": [
+              496,
+              471,
+              420,
+              491,
+              532,
+              537
+            ]
+          },
+          "formal_iid_guarantee": false
+        },
+        "python": "3.13.15",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "backend": "onednn",
+        "host": "Windows-11-10.0.26200-SP0",
+        "threads": 2,
+        "evaluated_split": "model_select",
+        "final_test_evaluated": false,
+        "calibration_data_used": false,
+        "artifacts": {
+          "config.yaml": "be3f196f0264e455b0ed19b4603b4264b75c0d2b89a75952653a59459c90e35d",
+          "epochs.jsonl": "54674111022bef977b9d2326dbe67a23dec26241e2e9b592e939dff755e76df6",
+          "fp32.pt": "0078f7fed399491b014c6725f84a1754d8a943e768417fdb86fc864a669e679b",
+          "metrics.json": "2fb491b23147d84a7b58f144ba6da4754b3641956079958d3d3a67c4d8fd8533",
+          "qat.pt": "092cecdf6f4890e537dfb399c20b84e41c2f0ba766955a213a07f03f8d164d25",
+          "select_outputs.npz": "9b0805eeae4e0c2effcfcc871f029fbf15b54d80c06732fb25a4210929311080",
+          "source_snapshot.zip": "9bb6b132add554f17e4845d4d6ea84c47c86d3b8aa9e88ff3788fd14b407a0cf",
+          "export/golden.npz": "4d2849c72cbfd339f26d161718a5beb5994b8b21352d09e9ca5ae09a134093c4",
+          "export/head_0.pt": "ddc771dd5ba49555497a4fc651bc382f84817e6fe97c28b51545093d74be657c",
+          "export/head_1.pt": "bb6d651681e95a5a83e12e4f1d83887364a16564085113fa1ec3ed2991cdf41e",
+          "export/head_2.pt": "ac92d4f1fefc4a8d539221045db164394ffcca1a0d32c0d844a6795ffe2a0957",
+          "export/quantization.json": "cc2c980a86770f16e2086a6779a11f764fbe9c889269f310a0ee969a85417cb0",
+          "export/stage_0.pt": "39160353f65bf8ffd37a30fadb0ea44aa4275a0fb906fab87347cc42a9ab6c76",
+          "export/stage_1.pt": "91a0a591ff638fe842a049d0251d2c9b3bb6c5cc074ab2d30445b0a7f699ef86",
+          "export/stage_2.pt": "174e287377a5c5fd350579549b9c4ce6f6d875da9065881d67f704b43faac9c2",
+          "export/weights.npz": "754b2120040404feeab27cc60924d4379db6994c112674ba56cb13126fd15e0a"
+        },
+        "source_snapshot_sha256": "9bb6b132add554f17e4845d4d6ea84c47c86d3b8aa9e88ff3788fd14b407a0cf"
+      }
+    },
+    {
+      "path": "results\\p2-uci-s42-repeat",
+      "manifest_sha256": "f87f60e8a30c5d0a21ca9c79c95f9ad53577610d84018c5f314864698c69d780",
+      "manifest": {
+        "status": "COMPLETED",
+        "run_id": "p2-uci-s42-repeat",
+        "seed": 42,
+        "commit": "2f5e780449b1acfbac1f75d3edbe59c54fd94ee5",
+        "working_tree_dirty": false,
+        "command": [
+          "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+          "train",
+          "--config",
+          "configs/experiment.yaml",
+          "--seed",
+          "42",
+          "--run-id",
+          "p2-uci-s42-repeat"
+        ],
+        "config": {
+          "prepared": "data/prepared/uci_har",
+          "results": "results",
+          "channels": [
+            8,
+            16,
+            24
+          ],
+          "classes": 6,
+          "window": 128,
+          "float_epochs": 12,
+          "qat_epochs": 6,
+          "batch_size": 128,
+          "learning_rate": 0.003,
+          "qat_learning_rate": 0.0005,
+          "threads": 2,
+          "backend": "onednn",
+          "confidence_threshold": 0.8,
+          "mass_threshold": 0.4,
+          "budget_exit": 1
+        },
+        "source_manifest": {
+          "dataset": "uci_har",
+          "seed": 42,
+          "config": {
+            "dataset": "uci_har",
+            "seed": 42,
+            "source": {
+              "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+              "path": "data/raw/uci_har.zip",
+              "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+            },
+            "output": "data/prepared/uci_har"
+          },
+          "source_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+          "artifact_sha256": "b4e8d79b8526ad7236cba329334cf445c0d2c4998e85dcc4289bdcaf94fc2353",
+          "shape": [
+            10299,
+            9,
+            128
+          ],
+          "subject_split": {
+            "train": [
+              1,
+              6,
+              11,
+              14,
+              16,
+              17,
+              21,
+              23,
+              25,
+              26,
+              27,
+              30
+            ],
+            "router_fit": [
+              8,
+              19,
+              29
+            ],
+            "model_select": [
+              5,
+              7,
+              28
+            ],
+            "cic_cal": [
+              3,
+              15,
+              22
+            ],
+            "test": [
+              2,
+              4,
+              9,
+              10,
+              12,
+              13,
+              18,
+              20,
+              24
+            ]
+          },
+          "audit": {
+            "cross_split_block_matches": 0,
+            "within_split_repeated_blocks": 9442,
+            "block_length": 64,
+            "block_starts": [
+              0,
+              64
+            ],
+            "subject_disjoint": true,
+            "scope": "Exact aligned boundary-block diagnostic; not an IID certificate"
+          },
+          "normalization_fit": "train only",
+          "parse_report": null,
+          "counts": {
+            "train": 4385,
+            "router_fit": 985,
+            "model_select": 992,
+            "cic_cal": 990,
+            "test": 2947
+          },
+          "class_counts": {
+            "train": [
+              748,
+              645,
+              594,
+              770,
+              817,
+              811
+            ],
+            "router_fit": [
+              153,
+              130,
+              125,
+              179,
+              192,
+              206
+            ],
+            "model_select": [
+              167,
+              149,
+              140,
+              164,
+              188,
+              184
+            ],
+            "cic_cal": [
+              158,
+              149,
+              127,
+              173,
+              177,
+              206
+            ],
+            "test": [
+              496,
+              471,
+              420,
+              491,
+              532,
+              537
+            ]
+          },
+          "formal_iid_guarantee": false
+        },
+        "python": "3.13.15",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "backend": "onednn",
+        "host": "Windows-11-10.0.26200-SP0",
+        "threads": 2,
+        "evaluated_split": "model_select",
+        "final_test_evaluated": false,
+        "calibration_data_used": false,
+        "artifacts": {
+          "config.yaml": "fbb57711b3a150238406b8937f687be976f3890ab840281fd01a1b6b1d16afa2",
+          "epochs.jsonl": "879079bad7fff51c04a35f76b13cbed2535b2848e203945ff511e27cd25a32d2",
+          "fp32.pt": "0078f7fed399491b014c6725f84a1754d8a943e768417fdb86fc864a669e679b",
+          "metrics.json": "89cec808fddb354eefe955adfb41c2c23c27ea8fba64c2e154f1ba6a331b9743",
+          "qat.pt": "092cecdf6f4890e537dfb399c20b84e41c2f0ba766955a213a07f03f8d164d25",
+          "select_outputs.npz": "9b0805eeae4e0c2effcfcc871f029fbf15b54d80c06732fb25a4210929311080",
+          "source_snapshot.zip": "332fb2f05eb5bc6af55dd4ef121510d1911fb0a1b65ae04964f8b91af467f58d",
+          "export/golden.npz": "4d2849c72cbfd339f26d161718a5beb5994b8b21352d09e9ca5ae09a134093c4",
+          "export/head_0.pt": "ddc771dd5ba49555497a4fc651bc382f84817e6fe97c28b51545093d74be657c",
+          "export/head_1.pt": "bb6d651681e95a5a83e12e4f1d83887364a16564085113fa1ec3ed2991cdf41e",
+          "export/head_2.pt": "ac92d4f1fefc4a8d539221045db164394ffcca1a0d32c0d844a6795ffe2a0957",
+          "export/quantization.json": "cc2c980a86770f16e2086a6779a11f764fbe9c889269f310a0ee969a85417cb0",
+          "export/stage_0.pt": "39160353f65bf8ffd37a30fadb0ea44aa4275a0fb906fab87347cc42a9ab6c76",
+          "export/stage_1.pt": "91a0a591ff638fe842a049d0251d2c9b3bb6c5cc074ab2d30445b0a7f699ef86",
+          "export/stage_2.pt": "174e287377a5c5fd350579549b9c4ce6f6d875da9065881d67f704b43faac9c2",
+          "export/weights.npz": "754b2120040404feeab27cc60924d4379db6994c112674ba56cb13126fd15e0a"
+        },
+        "source_snapshot_sha256": "332fb2f05eb5bc6af55dd4ef121510d1911fb0a1b65ae04964f8b91af467f58d"
+      }
+    }
+  ],
+  "metrics": {
+    "stage": "P2_DEVELOPMENT_ONLY",
+    "model": "TinyHAR-UQ-inspired reconstruction",
+    "evaluated_split": "model_select",
+    "final_test_evaluated": false,
+    "calibration_data_used": false,
+    "per_exit": {
+      "fp32": [
+        {
+          "accuracy": 0.8296371102333069,
+          "mean_evidential_mass": 0.3793284595012665
+        },
+        {
+          "accuracy": 0.8588709831237793,
+          "mean_evidential_mass": 0.16461221873760223
+        },
+        {
+          "accuracy": 0.8538306355476379,
+          "mean_evidential_mass": 0.05225178226828575
+        }
+      ],
+      "qat": [
+        {
+          "accuracy": 0.8175403475761414,
+          "mean_evidential_mass": 0.3827475607395172
+        },
+        {
+          "accuracy": 0.8629032373428345,
+          "mean_evidential_mass": 0.1581302434206009
+        },
+        {
+          "accuracy": 0.8558467626571655,
+          "mean_evidential_mass": 0.05414451286196709
+        }
+      ],
+      "int8": [
+        {
+          "accuracy": 0.8185483813285828,
+          "mean_evidential_mass": 0.38386255502700806
+        },
+        {
+          "accuracy": 0.8618951439857483,
+          "mean_evidential_mass": 0.1588498055934906
+        },
+        {
+          "accuracy": 0.8548387289047241,
+          "mean_evidential_mass": 0.054184719920158386
+        }
+      ]
+    },
+    "fp32_int8_difference": [
+      {
+        "prediction_agreement": 0.9788306355476379,
+        "evidence_max_abs_error": 3.864574432373047,
+        "probability_max_abs_error": 0.06851628422737122,
+        "evidence_mean_abs_error": 0.20746038854122162
+      },
+      {
+        "prediction_agreement": 0.9848790168762207,
+        "evidence_max_abs_error": 22.042625427246094,
+        "probability_max_abs_error": 0.2884768545627594,
+        "evidence_mean_abs_error": 1.0740123987197876
+      },
+      {
+        "prediction_agreement": 0.9768145084381104,
+        "evidence_max_abs_error": 94.04742431640625,
+        "probability_max_abs_error": 0.34660887718200684,
+        "evidence_mean_abs_error": 4.575710296630859
+      }
+    ],
+    "qat_int8_parity": [
+      {
+        "prediction_agreement": 0.9969757795333862,
+        "evidence_max_abs_error": 0.3819427490234375,
+        "probability_max_abs_error": 0.02811858057975769,
+        "evidence_mean_abs_error": 0.027486426755785942
+      },
+      {
+        "prediction_agreement": 0.9989919066429138,
+        "evidence_max_abs_error": 1.1160888671875,
+        "probability_max_abs_error": 0.03778308629989624,
+        "evidence_mean_abs_error": 0.0758492574095726
+      },
+      {
+        "prediction_agreement": 0.9989919066429138,
+        "evidence_max_abs_error": 3.447662353515625,
+        "probability_max_abs_error": 0.06096332520246506,
+        "evidence_mean_abs_error": 0.15726475417613983
+      }
+    ],
+    "export_parity": {
+      "exact": true,
+      "compared_samples": 992,
+      "exits": 3
+    },
+    "policies": {
+      "full": {
+        "overall_accuracy": 0.8548387096774194,
+        "acceptance_rate": 1.0,
+        "selective_risk": 0.14516129032258063,
+        "exit_counts": [
+          0,
+          0,
+          992
+        ],
+        "mean_macs": 74384.0,
+        "host_latency_ms": {
+          "mean": 0.25315967741935486,
+          "p50": 0.21615,
+          "p95": 0.490245
+        },
+        "latency_scope": "CPU single-sample wall time including Python controller; not MCU",
+        "risk_certificate": false
+      },
+      "confidence": {
+        "overall_accuracy": 0.8548387096774194,
+        "acceptance_rate": 0.7298387096774194,
+        "selective_risk": 0.06353591160220995,
+        "exit_counts": [
+          145,
+          329,
+          518
+        ],
+        "mean_macs": 56772.903225806454,
+        "host_latency_ms": {
+          "mean": 0.3745139112903225,
+          "p50": 0.34095,
+          "p95": 0.7296999999999997
+        },
+        "latency_scope": "CPU single-sample wall time including Python controller; not MCU",
+        "risk_certificate": false
+      },
+      "budget": {
+        "overall_accuracy": 0.8316532258064516,
+        "acceptance_rate": 0.9758064516129032,
+        "selective_risk": 0.1725206611570248,
+        "exit_counts": [
+          443,
+          549,
+          0
+        ],
+        "mean_macs": 34475.32258064516,
+        "host_latency_ms": {
+          "mean": 0.22377711693548386,
+          "p50": 0.20475,
+          "p95": 0.43266999999999967
+        },
+        "latency_scope": "CPU single-sample wall time including Python controller; not MCU",
+        "risk_certificate": false
+      }
+    },
+    "parameters": 3274,
+    "visited_exit_macs": [
+      23088,
+      43664,
+      74528
+    ],
+    "quantized_weight_bytes": 3208,
+    "host_export_bytes": 115615,
+    "hardware": {
+      "status": "NOT_MEASURED",
+      "flash_bytes": null,
+      "sram_bytes": null,
+      "energy_j": null
+    },
+    "integer_scope": "Actual qint8 weights/quint8 activations; float normalization, biases/scoring; host backend",
+    "formal_risk_guarantee": false
+  },
+  "commands": [
+    {
+      "argv": [
+        "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+        "train",
+        "--config",
+        "configs/experiment.yaml",
+        "--seed",
+        "42"
+      ],
+      "completion_status": "COMPLETED"
+    },
+    {
+      "argv": [
+        "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+        "train",
+        "--config",
+        "configs/experiment.yaml",
+        "--seed",
+        "42",
+        "--run-id",
+        "p2-uci-s42-repeat"
+      ],
+      "completion_status": "COMPLETED"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+schema: ferc.p13.final_protocol.v1
+status: DATA_COLLECTION_PENDING
+paper_title_zh: 面向资源受限微控制器的失败感知早退与风险校准选择性推理方法
+formal_method: P-old
+thresholds_q15:
+  B2: 25091
+  P-old: 23883
+risk: 0.10
+delta: 0.05
+sampling:
+  rate_hz: 50
+  window: 128
+  stride: 64
+  channels: [ax, ay, az, gx, gy, gz]
+classes:
+  dws: 0
+  ups: 1
+  sit: 2
+  std: 3
+  wlk: 4
+  jog: 5
+methods:
+  primary: [full, B0, B1, B2, P-old]
+  auxiliary: [F4]
+metrics:
+  - accuracy
+  - macro_f1
+  - selective_risk
+  - acceptance_rate
+  - correct_acceptance_rate
+  - aurc
+  - mean_cycles
+  - p95_cycles
+  - flash_bytes
+  - sram_bytes
+  - energy_per_inference
+data_requirements:
+  new_session_required: true
+  consent_reference_required: true
+  refit_normalizer: false
+  tuning_on_final_test: false
+  roles: [final_test]
+status_codes:
+  independent_data: DATA_COLLECTION_PENDING
+  current_device: BLOCKED
+  energy: NOT_MEASURED

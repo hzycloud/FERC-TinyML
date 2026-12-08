@@ -1,0 +1,35 @@
+{
+  "audit_date": "2026-11-04",
+  "scope": "INT8 convolution, average pooling and fully connected operator definitions relevant to the custom multi-exit graph",
+  "cmsis_nn": {
+    "url": "https://github.com/ARM-software/CMSIS-NN.git",
+    "observed_head": "9a88efea746b98f54d7674835b43b6c32e5a6f6b",
+    "observed_head_date": "2026-11-04T14:05:20+01:00",
+    "observed_head_subject": "Fix MVE 1xN convolution padding, im2col bounds, and s4 fallbacks (#258)",
+    "license": "Apache-2.0",
+    "files": {
+      "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "Include/arm_nnfunctions.h": "ea13c145af245fd60c3b1fc8f75d757ee31d4428bb78a92f2eec660f30f0cb7a",
+      "Source/ConvolutionFunctions/arm_convolve_s8.c": "40f8a02c35fe499299e935d250d715b0466c27cf45cec7236cd97ae15240dc9a",
+      "Source/PoolingFunctions/arm_avgpool_s8.c": "2817d6e0e2f52e587d073ff84dff7c4b62be4191827972d7f5ee8c6eb24c5901",
+      "Source/FullyConnectedFunctions/arm_fully_connected_s8.c": "e6eb8c143a8f473a218e5310820a346cccb1564fd4690b0a0fdaa1124f6a3435"
+    },
+    "finding": "The APIs provide int8 convolution with asymmetric input/output offsets, per-channel requantization, int32 bias, int8 average pooling, and int8/int32 fully connected kernels. The audited code was not linked into the firmware."
+  },
+  "tflite_micro": {
+    "url": "https://github.com/tensorflow/tflite-micro.git",
+    "observed_head": "fd2a85dfb3bedac81920e8667565b1044c6b6a43",
+    "observed_head_date": "2026-11-04T05:18:55+00:00",
+    "observed_head_subject": "Add Xtensa logical kernel implementation (#3938)",
+    "license": "Apache-2.0",
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "tensorflow/lite/micro/kernels/cmsis_nn/conv.cc": "d74be591ddbf885102f3e3fc3bcf490f0ea615c38b21f2b14d744e39991d29ee",
+      "tensorflow/lite/micro/kernels/cmsis_nn/pooling.cc": "73ce983605d1b22fc3596f95bb1bd7f06c3fc351320af339e48dfc515fe300ef",
+      "tensorflow/lite/micro/kernels/cmsis_nn/fully_connected.cc": "5ff3e8834ae416eab7a52eac821d2657c8a9f131e6c878cc8de729e00f980d72",
+      "tensorflow/lite/micro/micro_interpreter.cc": "0e6192c1eaefa6c822c901347ff54b542e0ffce3528e1af2a2a31cdf4f6aac53",
+      "tensorflow/lite/micro/micro_allocator.cc": "e9b004bed4b6e68de84f8dfeb9e711a6fb43013da8896e0927a444dd7b13c24c"
+    },
+    "finding": "TFLM registers the corresponding INT8 operators and delegates their CMSIS-NN implementations through a static-memory interpreter and tensor arena. The audited runtime and kernels were not built or executed."
+  }
+}

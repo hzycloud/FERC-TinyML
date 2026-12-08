@@ -1,0 +1,18 @@
+{
+  "protocol": "P14E_FULL_STUDY_V1",
+  "zero_gate_config": "configs/p14_zero_drift.json",
+  "zero_gate_config_sha256": "79896c143830c048fda005c6bd0d769cc0f3156de115d5ff567a46c4405b7316",
+  "known_load_repetitions": 3,
+  "known_load_samples_per_repetition": 32,
+  "known_load_relative_error_max": 0.05,
+  "shunt_slope_uv_per_a": 94353.66174621294,
+  "shunt_offset_uv": -8.16032180987228,
+  "pre_zero_max_age_hours": 24,
+  "retry_limit": 2,
+  "retry_wait_seconds": 2,
+  "warmup_chunks": 32,
+  "study_chunks": 800,
+  "target_ms": 1875,
+  "seed": 142,
+  "absolute_energy": "NOT_ESTABLISHED"
+}

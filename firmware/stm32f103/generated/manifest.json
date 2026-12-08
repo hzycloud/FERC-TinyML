@@ -1,0 +1,119 @@
+{
+  "source_run": "m5-motionsense-five-seed-p2-s42",
+  "source_revision": "ecb9450aef0043f3d63d705c80ab0fb87c8050e6",
+  "source_model_sha256": "b8398e00c573db3a6eb49a92c7be3776f9b5d7881bcbf778a0ac50434598775b",
+  "source_spec": {
+    "in_channels": 9,
+    "channels": [
+      8,
+      16,
+      24
+    ],
+    "classes": 6,
+    "window": 128
+  },
+  "golden_count": 4,
+  "golden_input_shape": [
+    4,
+    9,
+    1,
+    128
+  ],
+  "input_scale": 0.09492842108011246,
+  "input_zero_point": 132,
+  "max_reference_error": 1,
+  "golden_prediction_agreement": 1.0,
+  "stage_reference_max_error": 1,
+  "head_reference_max_error": 1,
+  "tensor_bytes": 3208,
+  "firmware_arithmetic": "integer_only",
+  "float_ops": [],
+  "scope": "MotionSense seed-42 shared INT8 multi-exit backbone with Q15 EEFP-CIC B0/B1/B2/P policy and UART/DWT transport",
+  "artifacts": {
+    "fixed_policy.json": "06c555fb4c506ef089424200ea4a59acfa6d32ee47477dbe1ef8306efb345324",
+    "fixed_test_metrics.json": "d35fb7ad6df909d4308877f680e436735cc0dcc060a1680ae00d2465ebc03859",
+    "golden_data.c": "a6875ce14f6c1df9c2b7a7a3340b9decf06e9a9271d62c94bede1ac7011baaa9",
+    "golden_data.h": "f1fca446f24eab64b5ea6c1501745ef89b464605c5956fa50af7aca405c8ccec",
+    "model_data.c": "2c0e7106ab53ecc2b1ed52ed04a5c423716afdfae237c0c9312c6c6814d65983",
+    "model_data.h": "a641238c26915e56a0dafa63e1e922e8f6d37c5c0b92052db6ae798583d0e21e",
+    "policy_data.c": "5a03b2b11fba5d734c3e2e5b19c20e7b2e4fa11b96e4b38b4389bce4f907b07a",
+    "policy_data.h": "50ec288a1daf611c0fd45487c17ed83bf65ad7089876fb13035a4f485172c67c"
+  },
+  "status": "COMPLETED",
+  "run_id": "ferc-q15-motionsense-s42",
+  "stage": "Q15_COMPLETE_POLICY_EXPORT",
+  "source_p2_commit": "ecb9450aef0043f3d63d705c80ab0fb87c8050e6",
+  "source_m2_commit": "ecb9450aef0043f3d63d705c80ab0fb87c8050e6",
+  "source_p2_manifest_sha256": "9ea51bb768396ec824e51ddf538a51ffb7882ae5ca412233ff9825a4140fbe3d",
+  "source_m2_manifest_sha256": "c49ad85f492a4a493a02fc5271a2c9000c48ff90e591aa17d49c1902e072cb21",
+  "freeze_sha256": "939c522563f65477cf48e0c88ca859380a0a8fc61f63526c620e8d2f4606a7e1",
+  "test_metrics": {
+    "B0": {
+      "accuracy": 0.862281822051937,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.13771817794806301,
+      "accepted_samples": 4698,
+      "accepted_errors": 647,
+      "exit_counts": [
+        3239,
+        1017,
+        442
+      ],
+      "mean_backbone_macs": 32381.799914857387,
+      "mean_score_calls": 1.3105576841209026,
+      "cic_threshold_q15_logit": null
+    },
+    "B1": {
+      "accuracy": 0.86504895700298,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.13495104299702002,
+      "accepted_samples": 4698,
+      "accepted_errors": 634,
+      "exit_counts": [
+        3337,
+        872,
+        489
+      ],
+      "mean_backbone_macs": 32261.35717326522,
+      "mean_score_calls": 1.2896977437207322,
+      "cic_threshold_q15_logit": null
+    },
+    "B2": {
+      "accuracy": 0.862281822051937,
+      "acceptance_rate": 0.8397190293742018,
+      "selective_risk": 0.0697084917617237,
+      "accepted_samples": 3945,
+      "accepted_errors": 275,
+      "exit_counts": [
+        3239,
+        1017,
+        442
+      ],
+      "mean_backbone_macs": 32381.799914857387,
+      "mean_score_calls": 1.3105576841209026,
+      "cic_threshold_q15_logit": 25091.0
+    },
+    "P": {
+      "accuracy": 0.86504895700298,
+      "acceptance_rate": 0.8463175819497658,
+      "selective_risk": 0.07595573440643863,
+      "accepted_samples": 3976,
+      "accepted_errors": 302,
+      "exit_counts": [
+        3337,
+        872,
+        489
+      ],
+      "mean_backbone_macs": 32261.35717326522,
+      "mean_score_calls": 1.2896977437207322,
+      "cic_threshold_q15_logit": 23883.0
+    }
+  },
+  "fixed_vs_float_test_comparison": {
+    "base_exit_agreement": 0.9980842911877394,
+    "corrected_exit_agreement": 0.9929757343550447,
+    "B2_acceptance_agreement": 0.9927628778203491,
+    "P_acceptance_agreement": 0.9914857386121754
+  },
+  "hardware_status": "NOT_MEASURED"
+}

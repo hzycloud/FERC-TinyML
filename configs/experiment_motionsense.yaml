@@ -1,0 +1,15 @@
+prepared: data/prepared/motionsense
+results: results
+channels: [8, 16, 24]
+classes: 6
+window: 128
+float_epochs: 12
+qat_epochs: 6
+batch_size: 128
+learning_rate: 0.003
+qat_learning_rate: 0.0005
+threads: 2
+backend: onednn
+confidence_threshold: 0.8
+mass_threshold: 0.4
+budget_exit: 1

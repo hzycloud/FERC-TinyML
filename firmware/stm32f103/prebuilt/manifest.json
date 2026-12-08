@@ -1,0 +1,12 @@
+{
+  "file": "ferc-complete-motionsense-s42.bin",
+  "target": "STM32F103C8T6",
+  "load_address": "0x08000000",
+  "size_bytes": 10218,
+  "sha256": "e13d29ca60e95b3ef106e6db1ea02de5e2490f0fb32b33e3b61a3cffba85bb89",
+  "source_run": "m5-motionsense-five-seed-p2-s42",
+  "model_scope": "MotionSense seed-42 shared INT8 multi-exit backbone with Q15 EEFP-CIC B0/B1/B2/P policy and UART/DWT transport",
+  "toolchain": "Zig 0.16.0",
+  "build_flags": "-target thumb-freestanding-eabi -mcpu=cortex_m3 -mfloat-abi=soft -Os",
+  "hardware_status": "NOT_PROGRAMMED"
+}

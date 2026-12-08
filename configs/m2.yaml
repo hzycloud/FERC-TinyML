@@ -1,0 +1,30 @@
+roles:
+  train: [1, 6, 11, 14, 16, 17, 21, 23, 25, 26, 27, 30]
+  router_fit: [8, 19]
+  pilot: [3, 29]
+  model_select: [5]
+  cp_cal: [7, 28]
+  cic_cal: [15, 22]
+  test: [2, 4, 9, 10, 12, 13, 18, 20, 24]
+alpha: 0.10
+epochs: 120
+learning_rate: 0.03
+correction_scale: 0.25
+route_thresholds: [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35,
+                   0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70,
+                   0.75, 0.80, 0.85, 0.90, 0.95]
+cic_quantiles: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]
+risk: 0.10
+delta: 0.05
+cic_method: cp
+paired_accuracy_tolerance: 0.01
+corrector_target: future_gain
+cost_weight: 0.50
+terminal_score: base_nonconformity
+terminal_risk_epochs: 150
+terminal_risk_learning_rate: 0.03
+per_sample_budget_exit: 2
+mean_cost_exit: 1
+batch_size: 128
+threads: 2
+seed: 42

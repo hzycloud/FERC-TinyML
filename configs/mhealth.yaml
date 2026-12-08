@@ -1,0 +1,42 @@
+dataset: mhealth
+seed: 42
+window: 128
+stride: 64
+sampling_rate_hz: 50
+activity_ids: [1, 2, 3, 4, 5, 6]
+source:
+  url: https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip
+  path: data/raw/mhealth.zip
+  sha256: 16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0
+  doi: https://doi.org/10.24432/C5TW22
+  license: CC-BY-4.0
+output: data/prepared/mhealth
+subject_split:
+  train: [1, 2]
+  router_fit: [3]
+  pilot: [4]
+  model_select: [5]
+  cp_cal: [6]
+  cic_cal: [7]
+  test: [8, 9, 10]
+training_config: configs/experiment_mhealth.yaml
+m2_config: configs/m2_mhealth.yaml
+seeds: [42, 43, 44, 45, 46]
+protocol_overrides:
+  roles:
+    train: [1, 2]
+    router_fit: [3]
+    pilot: [4]
+    model_select: [5]
+    cp_cal: [6]
+    cic_cal: [7]
+    test: [8, 9, 10]
+  corrector_target: cost_adjusted
+  cost_weights: [0.50, 1.00, 2.00, 4.00]
+  terminal_score: learned_error_risk
+  terminal_risk_epochs: 150
+  terminal_risk_learning_rate: 0.03
+bootstrap_replications: 2000
+bootstrap_seed: 20261112
+min_positive_seed_fraction: 0.80
+max_accuracy_drop: 0.01

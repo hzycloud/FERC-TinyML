@@ -1,0 +1,137 @@
+dataset: kuhar
+seed: 20261113
+window: 128
+stride: 64
+classes: 6
+task:
+  codes:
+  - 0
+  - 1
+  - 11
+  - 14
+  - 15
+  - 16
+  labels:
+  - standing
+  - sitting
+  - walking
+  - running
+  - upstairs
+  - downstairs
+  channels:
+  - acc_x
+  - acc_y
+  - acc_z
+  hz: 50
+source:
+  path: data/raw/kuhar.zip
+  url: https://data.mendeley.com/public-files/datasets/45f952y38r/files/49c6120b-59fd-466c-97da-35d53a4be595/file_downloaded
+  license: CC-BY-4.0
+  revision: 10.17632/45f952y38r.5
+  official_sha256: 9fe5d0052f2f1d6711afac42ee4badd968116afa8ba4b8ba591f4fdd771c2ec2
+  sha256: 9fe5d0052f2f1d6711afac42ee4badd968116afa8ba4b8ba591f4fdd771c2ec2
+output: data/prepared/kuhar
+subject_split: &id001
+  train:
+  - 1001
+  - 1004
+  - 1005
+  - 1007
+  - 1008
+  - 1009
+  - 1011
+  - 1014
+  - 1015
+  - 1017
+  - 1020
+  - 1023
+  - 1025
+  - 1026
+  - 1028
+  - 1030
+  - 1031
+  - 1032
+  - 1034
+  - 1036
+  - 1037
+  - 1038
+  - 1040
+  - 1047
+  - 1050
+  - 1058
+  - 1060
+  - 1067
+  - 1069
+  - 1071
+  - 1074
+  - 1075
+  - 1076
+  - 1080
+  router_fit:
+  - 1018
+  - 1024
+  - 1039
+  - 1045
+  - 1054
+  - 1062
+  pilot:
+  - 1013
+  - 1021
+  - 1041
+  - 1043
+  - 1064
+  - 1081
+  model_select:
+  - 1016
+  - 1022
+  - 1046
+  - 1048
+  - 1052
+  - 1073
+  cp_cal:
+  - 1003
+  - 1042
+  - 1049
+  - 1051
+  - 1063
+  - 1078
+  cic_cal:
+  - 1019
+  - 1029
+  - 1044
+  - 1066
+  - 1077
+  - 1101
+  test:
+  - 1002
+  - 1006
+  - 1010
+  - 1027
+  - 1033
+  - 1035
+  - 1053
+  - 1055
+  - 1056
+  - 1057
+  - 1061
+  - 1065
+  - 1068
+  - 1070
+  - 1072
+  - 1079
+training_config: configs/experiment_kuhar.yaml
+m2_config: configs/m2_kuhar.yaml
+seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+protocol_overrides:
+  roles: *id001
+bootstrap_replications: 2000
+bootstrap_seed: 20261113
+min_positive_seed_fraction: 0.8
+max_accuracy_drop: 0.01
+hhar_fold: null
+reporting_rule: Retain every outcome; no test-driven dataset filtering

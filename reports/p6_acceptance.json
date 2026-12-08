@@ -1,0 +1,56 @@
+{
+  "status": "PASS_P6_FINAL_STUDY",
+  "experiment_commit": "d42393ad2316ae922acce4c721d10b3ec15e0817",
+  "verification_commit": "e45af8144803a803d33a61fead27fc12e35db8ba",
+  "verification_working_tree_dirty": false,
+  "study_path": "results\\p6-study",
+  "datasets": [
+    "uci_har",
+    "wisdm"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed_metric_rows": 80,
+  "summary_rows": 16,
+  "robustness_rows": 160,
+  "effect_rows": 28,
+  "final_test_used": true,
+  "risk_protocols": [
+    0.1,
+    0.05
+  ],
+  "robustness": [
+    "noise_0.1",
+    "axis_drop_0"
+  ],
+  "hardware_status": "NOT_MEASURED",
+  "hashes": {
+    "study_manifest": "213922207129cb862c0e414e7d9fab0db92eb23a6487dd645c8d00a0da277034",
+    "seed_metrics": "0c552304ab0118aa1e20617dc58ef6be1cbf554594c42304fe335affef561fc6",
+    "summary": "2917d33b2f9d3971473938c1bf31ad26398ce1537c322240020cb621a93e9d64",
+    "robustness": "e4dda7ca73727cf61f230e48b1b5c479459d98cf93925575bfc914263e3217bf",
+    "paired_effects": "a28b3fdc5a15a10fe357c72052335dda4cb9a59ccc7808e756d6fe594f6d9982",
+    "report_summary": "2917d33b2f9d3971473938c1bf31ad26398ce1537c322240020cb621a93e9d64",
+    "report_robustness": "610b43d702dc54d2d58d82217f62a64cd28cc42c492895cee4e5fcbcba5df47f",
+    "report_effects": "a28b3fdc5a15a10fe357c72052335dda4cb9a59ccc7808e756d6fe594f6d9982",
+    "report_seed_metrics": "0c552304ab0118aa1e20617dc58ef6be1cbf554594c42304fe335affef561fc6",
+    "results_markdown": "a56eac95394f3d704cc7cd1e2d1629cee3e72931cab8e8e4cdc6575f7f56629d",
+    "risk_coverage.svg": "b08fd17e663429e078db328f7446d0eaf81f54e5e35b1f40b61753bb1f0bbd6a",
+    "risk_coverage.pdf": "279c9c30e389e9687e0d0e9f671ed25f8174aec6acb7faf1ffa74803d67ffdad",
+    "risk_coverage.png": "9080849f78e1ba7aadcc729ddde06032f89cc2d11dbcb91526bb19fac91f8895",
+    "accuracy_cost.svg": "62eb66f4d0e62dc9f4746292950b90322f63e60a4a682e553feb5afd4fe6afe9",
+    "accuracy_cost.pdf": "41c9df1aa0e57ab0f0be7ada97a81d57e58c4dcc9bc3e4d0dcdb54d5b03fe36f",
+    "accuracy_cost.png": "2d336461f15253fadfbb30e04362e09c6b2cb7b46a88b339622f913f96dafcf1",
+    "latency_memory.svg": "82dff8d5eb4a6c39b3b1f423f2cd138a896c4833ae78caefd14a80781862d52b",
+    "latency_memory.pdf": "7cffabbce969c9ae66bea94e1c11dcae8ceec99aa3adcf6f60085ea83b000264",
+    "latency_memory.png": "e15d42f19f0b38d14c121fc31b70523a145e884e0d5d1dd8887c715ce7be2e50",
+    "ablation.svg": "3b3343bfca9ee5dbf20b222cfbebbaea7957e4a44067c8410e3699717533ff38",
+    "ablation.pdf": "81893f329e8bec95265a2790dc609a19d720be1e3cc3050b7085a6947a3033aa",
+    "ablation.png": "566584d691dee8567f98ea6585b20056f66149931a0132f359c2b7400b092097"
+  }
+}

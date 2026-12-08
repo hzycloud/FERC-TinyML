@@ -1,0 +1,809 @@
+{
+  "status": "PASS_P3_ROUTING_COMPONENT",
+  "code_commit": "727206d688cf8987fab03a58069f7f6542437b10",
+  "seed": 42,
+  "same_seed_router_weights_exact": true,
+  "same_seed_losses_exact": true,
+  "same_seed_outputs_exact": true,
+  "all_candidate_metrics_exact": true,
+  "backbone_unchanged": true,
+  "official_audit": {
+    "status": "PASS",
+    "scope": "isolated_unmodified_official_key_functions",
+    "official_commit": "c87113e7ab5a5813d0dc3c0c251bb77c859f52c0",
+    "archive_sha256": "8a056a3de29583328bf380d5984d2d0d0ee49748dd7b4796b92a3246e5ca33ac",
+    "source_hashes": {
+      "eval.py": "d022ab29f7ba1644210d1b3fec2f3d46d0b95bc49a05143e53b81e5d31ba1af6",
+      "architectures/early_exits/meta_exits/confidence_modules.py": "4c66d17447d579c92135f1eabbf0dd3c095bc77351ad49534cccd0972a55f3bb",
+      "LICENSE": "2d59b8b59547464a45290b537d38b202c9b38451848825782d501d30fb321268"
+    },
+    "license": "MIT",
+    "definitions": [
+      "ComputeSavingAUROCScore",
+      "MultiExitPerformanceScore",
+      "auroc_on_exit_decision",
+      "compute_meta_losses",
+      "exit_share_averaging",
+      "meta_head_loss",
+      "meta_pl_head_loss"
+    ],
+    "stop_patterns": 8,
+    "stop_targets_exact": true,
+    "official_auroc_matches": true,
+    "original_mlp_optimizer_step": true,
+    "original_mlp_loss": 0.6831914186477661,
+    "official_mixed_exit_auroc": "NaN by original design",
+    "torch": "2.15.0+cpu",
+    "sklearn": "1.9.1",
+    "full_upstream_training": "NOT_RUN",
+    "hardware": "NOT_MEASURED"
+  },
+  "official_audit_sha256": "445deba522a250eeb0ee6d721a262d8f725616ebd4223ed73908b17f0ed417f8",
+  "final_test_evaluated": false,
+  "risk_certificate": false,
+  "runs": [
+    {
+      "path": "D:\\work\\FERC_TinyML\\results\\p3-20261104T140155978411Z-s42",
+      "manifest_sha256": "2122aa5e89e5094014d4816b2958e56198bf2df3a6d24642bee3d35ec34c3144",
+      "manifest": {
+        "status": "COMPLETED",
+        "stage": "P3_ROUTER_ADAPTATION",
+        "seed": 42,
+        "run_id": "p3-20261104T140155978411Z-s42",
+        "commit": "727206d688cf8987fab03a58069f7f6542437b10",
+        "working_tree_dirty": false,
+        "parent_id": "p2-uci-s42-repeat",
+        "parent_manifest_sha256": "f87f60e8a30c5d0a21ca9c79c95f9ad53577610d84018c5f314864698c69d780",
+        "parent_source_sha256": "b4e8d79b8526ad7236cba329334cf445c0d2c4998e85dcc4289bdcaf94fc2353",
+        "config": {
+          "results": "results",
+          "top_k": 3,
+          "hidden": 8,
+          "epochs": 100,
+          "learning_rate": 0.01,
+          "thresholds": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.8,
+            0.9,
+            0.95,
+            0.99
+          ],
+          "budget_exit": 2,
+          "mean_cost_exit": 1,
+          "accept_mass": 0.4,
+          "threads": 2
+        },
+        "command": [
+          "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+          "fit-router",
+          "--method",
+          "eefp",
+          "--run-id",
+          "p2-uci-s42-repeat",
+          "--config",
+          "configs/router.yaml",
+          "--seed",
+          "42"
+        ],
+        "python": "3.13.15",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "host": "Windows-11-10.0.26200-SP0",
+        "source_snapshot_sha256": "181b43fb2ead61723b70e0c9876d09fd4a30fad3f17aecc0fa67c90d1145c341",
+        "data_counts": {
+          "router_fit": 985,
+          "model_select": 992
+        },
+        "calibration_data_used": false,
+        "final_test_evaluated": false,
+        "artifacts": {
+          "config.yaml": "dfd38e64efdcaa7b75153b4f1224de9adf218a32815592d7ba68099715881fe3",
+          "epochs.jsonl": "706b669e5ed6c80baccc9f1720ef5a222ac40f2bbb0d378986146668166742c9",
+          "fit_targets_scores.npz": "29d9aab864103f2a987adb56768618ef273b63fc075b18cd469591820aa14e15",
+          "metrics.json": "d3125c2231ce580e3a747c6b367e515a405fc8053183564543406ce7c2927f63",
+          "router.pt": "ba58af090c42d3a8a039743f2c3150ce8fe4cd79e23473d5b2f8591c724c07d3",
+          "select_routes.npz": "556bd1ef5c4ef26ac1b1472fb84147a8d88098e919c2b92f6dc261401833d14b",
+          "source_snapshot.zip": "181b43fb2ead61723b70e0c9876d09fd4a30fad3f17aecc0fa67c90d1145c341"
+        }
+      }
+    },
+    {
+      "path": "results\\p3-uci-s42-repeat",
+      "manifest_sha256": "04c31c2950996d6207404c6cb5c2b165a0db0e85aa933300c3322de73d6c6571",
+      "manifest": {
+        "status": "COMPLETED",
+        "stage": "P3_ROUTER_ADAPTATION",
+        "seed": 42,
+        "run_id": "p3-uci-s42-repeat",
+        "commit": "727206d688cf8987fab03a58069f7f6542437b10",
+        "working_tree_dirty": false,
+        "parent_id": "p2-uci-s42-repeat",
+        "parent_manifest_sha256": "f87f60e8a30c5d0a21ca9c79c95f9ad53577610d84018c5f314864698c69d780",
+        "parent_source_sha256": "b4e8d79b8526ad7236cba329334cf445c0d2c4998e85dcc4289bdcaf94fc2353",
+        "config": {
+          "results": "results",
+          "top_k": 3,
+          "hidden": 8,
+          "epochs": 100,
+          "learning_rate": 0.01,
+          "thresholds": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.8,
+            0.9,
+            0.95,
+            0.99
+          ],
+          "budget_exit": 2,
+          "mean_cost_exit": 1,
+          "accept_mass": 0.4,
+          "threads": 2
+        },
+        "command": [
+          "D:\\work\\FERC_TinyML\\src\\ferc_tinyml\\cli.py",
+          "fit-router",
+          "--method",
+          "eefp",
+          "--run-id",
+          "p2-uci-s42-repeat",
+          "--config",
+          "configs/router.yaml",
+          "--seed",
+          "42",
+          "--router-id",
+          "p3-uci-s42-repeat"
+        ],
+        "python": "3.13.15",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "host": "Windows-11-10.0.26200-SP0",
+        "source_snapshot_sha256": "9181fa9912fa5f564846467fc6e785294e486e56fa62800778c8455d709c88a6",
+        "data_counts": {
+          "router_fit": 985,
+          "model_select": 992
+        },
+        "calibration_data_used": false,
+        "final_test_evaluated": false,
+        "artifacts": {
+          "config.yaml": "12d4d2766b3c2587885653c270e0a0ef1d43847e663f84bfcae4e578a3a364b2",
+          "epochs.jsonl": "706b669e5ed6c80baccc9f1720ef5a222ac40f2bbb0d378986146668166742c9",
+          "fit_targets_scores.npz": "29d9aab864103f2a987adb56768618ef273b63fc075b18cd469591820aa14e15",
+          "metrics.json": "04efb65424d354b0eca9d1f22817d3350cb646955c6541d3615f311a80210662",
+          "router.pt": "ba58af090c42d3a8a039743f2c3150ce8fe4cd79e23473d5b2f8591c724c07d3",
+          "select_routes.npz": "556bd1ef5c4ef26ac1b1472fb84147a8d88098e919c2b92f6dc261401833d14b",
+          "source_snapshot.zip": "9181fa9912fa5f564846467fc6e785294e486e56fa62800778c8455d709c88a6"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "stage": "P3_ROUTING_ONLY",
+    "label": "EEFP-related HAR adaptation, terminal mass heuristic",
+    "parameters": 106,
+    "router_weight_bytes": 424,
+    "backbone_frozen": true,
+    "mean_total_macs_limit": 43664,
+    "per_sample_backbone_macs_budget": 74528,
+    "candidates": {
+      "max_probability": [
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 23088.0,
+          "threshold": 0.1
+        },
+        {
+          "overall_accuracy": 0.8205645161290323,
+          "acceptance_rate": 0.4495967741935484,
+          "selective_risk": 0.20403587443946192,
+          "exit_counts": [
+            985,
+            7,
+            0
+          ],
+          "mean_backbone_macs": 23233.1935483871,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 23233.1935483871,
+          "threshold": 0.3
+        },
+        {
+          "overall_accuracy": 0.8558467741935484,
+          "acceptance_rate": 0.842741935483871,
+          "selective_risk": 0.14593301435406703,
+          "exit_counts": [
+            362,
+            558,
+            72
+          ],
+          "mean_backbone_macs": 38395.54838709677,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 38395.54838709677,
+          "threshold": 0.5
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            147,
+            504,
+            341
+          ],
+          "mean_backbone_macs": 51224.43548387097,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 51224.43548387097,
+          "threshold": 0.7
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            145,
+            329,
+            518
+          ],
+          "mean_backbone_macs": 56772.903225806454,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 56772.903225806454,
+          "threshold": 0.8
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            253,
+            739
+          ],
+          "mean_backbone_macs": 66656.43548387097,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 66656.43548387097,
+          "threshold": 0.9
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            145,
+            847
+          ],
+          "mean_backbone_macs": 70016.62903225806,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 70016.62903225806,
+          "threshold": 0.95
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 74528.0,
+          "threshold": 0.99
+        }
+      ],
+      "entropy": [
+        {
+          "overall_accuracy": 0.8205645161290323,
+          "acceptance_rate": 0.4949596774193548,
+          "selective_risk": 0.1955193482688391,
+          "exit_counts": [
+            927,
+            65,
+            0
+          ],
+          "mean_backbone_macs": 24436.225806451614,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 24436.225806451614,
+          "threshold": 0.1
+        },
+        {
+          "overall_accuracy": 0.8598790322580645,
+          "acceptance_rate": 0.9526209677419355,
+          "selective_risk": 0.14497354497354498,
+          "exit_counts": [
+            193,
+            778,
+            21
+          ],
+          "mean_backbone_macs": 40314.17741935484,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 40314.17741935484,
+          "threshold": 0.3
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            147,
+            396,
+            449
+          ],
+          "mean_backbone_macs": 54584.62903225807,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 54584.62903225807,
+          "threshold": 0.5
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            329,
+            663
+          ],
+          "mean_backbone_macs": 64291.854838709674,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 64291.854838709674,
+          "threshold": 0.7
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            157,
+            835
+          ],
+          "mean_backbone_macs": 69643.2741935484,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 69643.2741935484,
+          "threshold": 0.8
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 74528.0,
+          "threshold": 0.9
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 74528.0,
+          "threshold": 0.95
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 74528.0,
+          "threshold": 0.99
+        }
+      ],
+      "evidential_mass": [
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 23088.0,
+          "threshold": 0.1
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4475806451612903,
+          "selective_risk": 0.20495495495495497,
+          "exit_counts": [
+            991,
+            1,
+            0
+          ],
+          "mean_backbone_macs": 23108.74193548387,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 23108.74193548387,
+          "threshold": 0.3
+        },
+        {
+          "overall_accuracy": 0.8175403225806451,
+          "acceptance_rate": 0.5856854838709677,
+          "selective_risk": 0.17555938037865748,
+          "exit_counts": [
+            839,
+            150,
+            3
+          ],
+          "mean_backbone_macs": 26354.854838709678,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 26354.854838709678,
+          "threshold": 0.5
+        },
+        {
+          "overall_accuracy": 0.8538306451612904,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.14646464646464652,
+          "exit_counts": [
+            209,
+            673,
+            110
+          ],
+          "mean_backbone_macs": 42751.354838709674,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 42751.354838709674,
+          "threshold": 0.7
+        },
+        {
+          "overall_accuracy": 0.8558467741935484,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1444444444444445,
+          "exit_counts": [
+            179,
+            542,
+            271
+          ],
+          "mean_backbone_macs": 48382.790322580644,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 48382.790322580644,
+          "threshold": 0.8
+        },
+        {
+          "overall_accuracy": 0.8528225806451613,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.14747474747474743,
+          "exit_counts": [
+            0,
+            237,
+            755
+          ],
+          "mean_backbone_macs": 67154.24193548386,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 67154.24193548386,
+          "threshold": 0.9
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            142,
+            850
+          ],
+          "mean_backbone_macs": 70109.96774193548,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 70109.96774193548,
+          "threshold": 0.95
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 0.0,
+          "mean_total_macs": 74528.0,
+          "threshold": 0.99
+        }
+      ],
+      "eefp": [
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.1
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.3
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.5
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.7
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.8
+        },
+        {
+          "overall_accuracy": 0.8185483870967742,
+          "acceptance_rate": 0.4465725806451613,
+          "selective_risk": 0.20541760722347635,
+          "exit_counts": [
+            992,
+            0,
+            0
+          ],
+          "mean_backbone_macs": 23088.0,
+          "mean_gate_macs": 32.0,
+          "mean_total_macs": 23120.0,
+          "threshold": 0.9
+        },
+        {
+          "overall_accuracy": 0.8618951612903226,
+          "acceptance_rate": 0.9758064516129032,
+          "selective_risk": 0.14152892561983466,
+          "exit_counts": [
+            145,
+            847,
+            0
+          ],
+          "mean_backbone_macs": 40656.41935483871,
+          "mean_gate_macs": 79.81451612903226,
+          "mean_total_macs": 40736.23387096774,
+          "threshold": 0.95
+        },
+        {
+          "overall_accuracy": 0.8548387096774194,
+          "acceptance_rate": 0.9979838709677419,
+          "selective_risk": 0.1454545454545455,
+          "exit_counts": [
+            0,
+            0,
+            992
+          ],
+          "mean_backbone_macs": 74528.0,
+          "mean_gate_macs": 88.0,
+          "mean_total_macs": 74616.0,
+          "threshold": 0.99
+        }
+      ]
+    },
+    "policies": {
+      "max_probability": {
+        "overall_accuracy": 0.8558467741935484,
+        "acceptance_rate": 0.842741935483871,
+        "selective_risk": 0.14593301435406703,
+        "exit_counts": [
+          362,
+          558,
+          72
+        ],
+        "mean_backbone_macs": 38395.54838709677,
+        "mean_gate_macs": 0.0,
+        "mean_total_macs": 38395.54838709677,
+        "threshold": 0.5,
+        "host_latency_ms": {
+          "mean": 0.3107510080645161,
+          "p50": 0.28285,
+          "p95": 0.5771849999999997
+        },
+        "host_scoring_ns_per_sample": 15243.649193548386,
+        "host_scoring_ns_per_learned_gate": null,
+        "learned_gate_calls": 0,
+        "scoring_scope": "Feature construction and stop scoring, excluding backbone and base Dirichlet normalization",
+        "risk_certificate": false
+      },
+      "entropy": {
+        "overall_accuracy": 0.8598790322580645,
+        "acceptance_rate": 0.9526209677419355,
+        "selective_risk": 0.14497354497354498,
+        "exit_counts": [
+          193,
+          778,
+          21
+        ],
+        "mean_backbone_macs": 40314.17741935484,
+        "mean_gate_macs": 0.0,
+        "mean_total_macs": 40314.17741935484,
+        "threshold": 0.3,
+        "host_latency_ms": {
+          "mean": 0.296765625,
+          "p50": 0.26975,
+          "p95": 0.5252999999999999
+        },
+        "host_scoring_ns_per_sample": 27250.8064516129,
+        "host_scoring_ns_per_learned_gate": null,
+        "learned_gate_calls": 0,
+        "scoring_scope": "Feature construction and stop scoring, excluding backbone and base Dirichlet normalization",
+        "risk_certificate": false
+      },
+      "evidential_mass": {
+        "overall_accuracy": 0.8538306451612904,
+        "acceptance_rate": 0.9979838709677419,
+        "selective_risk": 0.14646464646464652,
+        "exit_counts": [
+          209,
+          673,
+          110
+        ],
+        "mean_backbone_macs": 42751.354838709674,
+        "mean_gate_macs": 0.0,
+        "mean_total_macs": 42751.354838709674,
+        "threshold": 0.7,
+        "host_latency_ms": {
+          "mean": 0.33234133064516125,
+          "p50": 0.28290000000000004,
+          "p95": 0.680535
+        },
+        "host_scoring_ns_per_sample": 38419.05241935484,
+        "host_scoring_ns_per_learned_gate": null,
+        "learned_gate_calls": 0,
+        "scoring_scope": "Feature construction and stop scoring, excluding backbone and base Dirichlet normalization",
+        "risk_certificate": false
+      },
+      "eefp": {
+        "overall_accuracy": 0.8618951612903226,
+        "acceptance_rate": 0.9758064516129032,
+        "selective_risk": 0.14152892561983466,
+        "exit_counts": [
+          145,
+          847,
+          0
+        ],
+        "mean_backbone_macs": 40656.41935483871,
+        "mean_gate_macs": 79.81451612903226,
+        "mean_total_macs": 40736.23387096774,
+        "threshold": 0.95,
+        "host_latency_ms": {
+          "mean": 0.4204647177419355,
+          "p50": 0.38045,
+          "p95": 0.7199649999999996
+        },
+        "host_scoring_ns_per_sample": 90708.87096774194,
+        "host_scoring_ns_per_learned_gate": 48930.5057096248,
+        "learned_gate_calls": 1839,
+        "scoring_scope": "Feature construction and stop scoring, excluding backbone and base Dirichlet normalization",
+        "risk_certificate": false
+      }
+    },
+    "target_auroc": {
+      "max_probability": [
+        0.7804214402618658,
+        0.9475997295469912
+      ],
+      "entropy": [
+        0.6067921440261865,
+        0.7809330628803245
+      ],
+      "evidential_mass": [
+        0.39805646481178397,
+        0.4394016227180527
+      ],
+      "eefp": [
+        0.731597790507365,
+        0.9437964841108857
+      ]
+    },
+    "correctness_auroc": {
+      "max_probability": [
+        0.6568999726327313,
+        0.7256456225722457
+      ],
+      "entropy": [
+        0.4913485221674877,
+        0.5894053869466854
+      ],
+      "evidential_mass": [
+        0.43483169129720856,
+        0.3589832244845691
+      ],
+      "eefp": [
+        0.6039853585112206,
+        0.6923848550817433
+      ]
+    },
+    "offline_online_parity": true,
+    "offline_online_verified_methods": [
+      "max_probability",
+      "entropy",
+      "evidential_mass",
+      "eefp"
+    ],
+    "offline_online_verified_samples": 3968,
+    "fit_stop_positive_rates": [
+      0.9299492239952087,
+      0.9786801934242249,
+      1.0
+    ],
+    "select_stop_positive_rates": [
+      0.9475806355476379,
+      0.9939516186714172,
+      1.0
+    ],
+    "calibration_data_used": false,
+    "final_test_evaluated": false,
+    "risk_certificate": false,
+    "hardware_status": "NOT_MEASURED",
+    "router_arithmetic": "FP32 host MLP; backbone remains INT8",
+    "backbone_outputs_unchanged": true
+  }
+}

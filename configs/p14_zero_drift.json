@@ -1,0 +1,19 @@
+{
+  "protocol": "P14E_ZERO_5V_BYPASS_V1",
+  "stage": "pre_study_baseline",
+  "repetitions": 5,
+  "samples_per_repetition": 32,
+  "ina226_address": 68,
+  "manufacturer": 21577,
+  "die": 8800,
+  "config": 16679,
+  "raw_bus_voltage_sanity_v": [4.5, 6.0],
+  "absolute_shunt_uv_max": 20.0,
+  "within_repetition_sample_sd_uv_max": 2.5,
+  "repetition_mean_range_uv_max": 5.0,
+  "post_study_absolute_mean_shift_uv_max": 5.0,
+  "post_study_raw_bus_relative_mean_shift_max": 0.02,
+  "required_flash_sha256": "1b9536a759124596a175b01da23e86cb03eac479121616bd05883c4ddce5d8bf",
+  "absolute_energy": "NOT_ESTABLISHED",
+  "formal_study": "NOT_RUN"
+}

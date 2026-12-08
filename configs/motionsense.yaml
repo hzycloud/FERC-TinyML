@@ -1,0 +1,21 @@
+dataset: motionsense
+seed: 42
+window: 128
+stride: 64
+sampling_rate_hz: 50
+source:
+  url: https://raw.githubusercontent.com/mmalekzadeh/motion-sense/master/data/A_DeviceMotion_data.zip
+  path: data/raw/motionsense_A_DeviceMotion_data.zip
+  sha256: bc632abddbb1e92db31daa7b740710bc8f756f90febe385e6f1dc32ff8d92285
+  repository: https://github.com/mmalekzadeh/motion-sense
+  commit: 261cb0d60611a049ab38127738e42cc510ed50f4
+  license: MIT
+output: data/prepared/motionsense
+subject_split:
+  train: [2, 3, 5, 9, 12, 14, 15, 22, 23]
+  router_fit: [8, 18]
+  pilot: [7, 24]
+  model_select: [4, 11]
+  cp_cal: [1, 21]
+  cic_cal: [6, 13]
+  test: [10, 16, 17, 19, 20]

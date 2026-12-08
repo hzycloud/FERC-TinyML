@@ -1,0 +1,26 @@
+{
+  "status": "P15_FROZEN_OPTIMIZATION_CLOSED",
+  "date": "2026-11-19",
+  "source_commit": "4c21348c842d1a28464d1fa5df99c2f8e53670d9",
+  "protocol_sha256": "8c41f1d743a6d996b5bb58a66db544f596841ead4a776cf3ca9b785fa67bd109",
+  "config_sha256": "6237a43c9afc186198ca0c1c4c82d03d3513c6c20868214a81dd973106f6645e",
+  "delivery_manifest_sha256": "9ce9c1c9f7ba11ad52db9e97fddb458e50d0b7e1dd3475b1b1969edcc397c3b5",
+  "core_sha256": {
+    "development_freeze.json": "de4ecdeeae9d972a99aec830cd1b8f503782d6f96a179a2a453e74860554ab82",
+    "evaluation.json": "b8443d15da16b9ad20bc36c524af47c7f70862736f1b1c07836fa3d7a65883e7",
+    "replay_metrics.json": "e2b19890e81320579ff0e57881b3d4f93da38c942af9193b1a197695b811e61b",
+    "replay/latest.json": "7a8b7c1ac3ee3e91d6dd34ec957088a851a46ea3d37d6c10e1b7bd4e9fbc3b8c",
+    "audit-v2/verification.json": "d551a522afb81c5b6f90f767d7beaf061bb633daebbf76e00ec9d03f85b82c5c",
+    "component_profile.json": "f26d31a07cbf270b8ec7e50eedbedf6470d2ba83e9b985ca1f274515ec48eee9",
+    "deployment/freeze.json": "4e301b59900eb9e8d0a40de7bf7a0d348cca83f38bba393d2b04e3a827e1267c",
+    "deployment/seal.json": "b4d420e049a787d95f06ad0b1fdad1df5d893780b5e29c1250dbad9629787021",
+    "deployment/parameters.bin": "c13c77f9e83591bf81b9634ce2a11c9762d865c77ee20fa9c39fd9bbfb73b3a9",
+    "deployment/q15-cic.json": "6f2dbe94de0998fddf233ae28d2b0df2d850b8cf982473cd76534ce154a5ad98"
+  },
+  "new_optimization_allowed": false,
+  "independent_final_data": "BLOCKED",
+  "p15_energy": "NOT_MEASURED",
+  "absolute_energy": "NOT_ESTABLISHED",
+  "history_files_verified": 1804,
+  "artifact_count": 4700
+}

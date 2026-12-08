@@ -1,0 +1,18 @@
+{
+  "seeds": [42, 43, 44, 45, 46],
+  "risk": 0.1,
+  "delta": 0.05,
+  "score_l2": [0.0, 0.01, 0.1],
+  "score_epochs": 150,
+  "score_learning_rate": 0.03,
+  "all_exit_floor": 0.1,
+  "gate_quantiles": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "acceptance_targets": [0.25, 0.5, 0.75],
+  "risk_targets": [0.05, 0.1],
+  "joint_risk_target": 0.1,
+  "score_fit_role": "router_fit",
+  "selection_role": "model_select",
+  "training_role_reuse": "Score-fit reuses historical router-fit subjects; not independent router/scorer training",
+  "test_scope": "EXPLORATORY historical exposed test; no unexposed final cohort available",
+  "selection": "Development-only budget feasibility, nonNULL CIC screen, macro correct acceptance, efficiency, p95 MAC; actual CIC-cal/test never select"
+}

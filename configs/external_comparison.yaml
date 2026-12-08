@@ -1,0 +1,15 @@
+study: results/m5-motionsense-five-seed
+prepared: data/prepared/motionsense
+output: results/external-comparison-motionsense
+seeds: [42, 43, 44, 45, 46]
+batch_size: 256
+threads: 2
+selective_coverage: 0.80
+laplace_coverage: 0.80
+laplace_prior_precision: 100.0
+sgr_risk: 0.10
+cic_delta: 0.05
+head_epochs: 100
+learning_rate: 0.03
+entropy_thresholds: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90, 1.00]
+mean_cost_limit: 33288.41

@@ -1,0 +1,45 @@
+dataset: pamap2
+seed: 42
+window: 128
+stride: 64
+source_sampling_rate_hz: 100
+target_sampling_rate_hz: 50
+max_gap_seconds: 0.025
+subjects: [101, 102, 103, 104, 105, 106, 107, 108]
+activity_ids: [1, 2, 3, 4, 5, 6]
+source:
+  url: https://archive.ics.uci.edu/static/public/231/pamap2%2Bphysical%2Bactivity%2Bmonitoring.zip
+  path: data/raw/pamap2.zip
+  sha256: 76b3580bd5a804121f507717cb498c66a312ef5c774f4a78ac470e6558add352
+  doi: https://doi.org/10.24432/C5NW2H
+  license: CC-BY-4.0
+output: data/prepared/pamap2
+subject_split:
+  train: [101]
+  router_fit: [102]
+  pilot: [103]
+  model_select: [104]
+  cp_cal: [105]
+  cic_cal: [106]
+  test: [107, 108]
+training_config: configs/experiment_pamap2.yaml
+m2_config: configs/m2_pamap2.yaml
+seeds: [42, 43, 44, 45, 46]
+protocol_overrides:
+  roles:
+    train: [101]
+    router_fit: [102]
+    pilot: [103]
+    model_select: [104]
+    cp_cal: [105]
+    cic_cal: [106]
+    test: [107, 108]
+  corrector_target: cost_adjusted
+  cost_weights: [0.50, 1.00, 2.00, 4.00]
+  terminal_score: learned_error_risk
+  terminal_risk_epochs: 150
+  terminal_risk_learning_rate: 0.03
+bootstrap_replications: 2000
+bootstrap_seed: 20261112
+min_positive_seed_fraction: 0.80
+max_accuracy_drop: 0.01

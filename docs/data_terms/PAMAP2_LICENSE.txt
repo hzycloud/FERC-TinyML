@@ -1,0 +1,18 @@
+PAMAP2 Physical Activity Monitoring
+
+Source:
+https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring
+
+DOI:
+https://doi.org/10.24432/C5NW2H
+
+License shown by UCI at retrieval:
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Attribution:
+Reiss, A. and Stricker, D. Introducing a New Benchmarked Dataset for
+Activity Monitoring. BSN 2012.
+
+The official archive is not redistributed in this repository. The experiment
+uses the three 100 Hz IMU acceleration triples, resamples them to 50 Hz, and
+selects protocol activity IDs 1 through 6.

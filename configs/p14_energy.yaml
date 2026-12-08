@@ -1,0 +1,19 @@
+{
+  "phase": "P14D_SMOKE",
+  "modes": ["B0", "B1", "B2", "P", "full"],
+  "clock_hz": 72000000,
+  "epsilon": 0.10,
+  "delta": 0.05,
+  "ina226_address": 68,
+  "ina226_config": 16679,
+  "sample_interval_ms": 50,
+  "sample_capacity": 128,
+  "input_capacity": 8,
+  "golden_inputs": 4,
+  "smoke_target_ms": 1875,
+  "later_study_windows": 256,
+  "later_study_chunks": 32,
+  "later_study_repeats": 5,
+  "later_study_seed": 142,
+  "absolute_energy": "NOT_ESTABLISHED"
+}

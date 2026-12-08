@@ -1,0 +1,7 @@
+dataset: uci_har
+seed: 42
+source:
+  url: https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip
+  path: data/raw/uci_har.zip
+  sha256: c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031
+output: data/prepared/uci_har

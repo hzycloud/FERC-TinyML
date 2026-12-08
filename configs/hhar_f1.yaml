@@ -1,0 +1,65 @@
+dataset: hhar
+seed: 20261113
+window: 128
+stride: 64
+classes: 6
+task:
+  codes:
+  - bike
+  - sit
+  - stand
+  - walk
+  - stairsup
+  - stairsdown
+  labels:
+  - biking
+  - sitting
+  - standing
+  - walking
+  - upstairs
+  - downstairs
+  channels:
+  - nexus4_1_acc_x
+  - nexus4_1_acc_y
+  - nexus4_1_acc_z
+  hz: 50
+source:
+  path: data/raw/hhar.zip
+  url: https://archive.ics.uci.edu/static/public/344/heterogeneity+activity+recognition.zip
+  license: CC-BY-4.0
+  revision: 10.24432/C5689X
+  sha256: 8c9f8dd5f50074feaad2c5cec5d927a4fc8366324de26079629a3de3aef0e124
+output: data/prepared/hhar_f1
+subject_split: &id001
+  train:
+  - 1
+  - 2
+  - 3
+  router_fit:
+  - 5
+  pilot:
+  - 6
+  model_select:
+  - 7
+  cp_cal:
+  - 8
+  cic_cal:
+  - 9
+  test:
+  - 4
+training_config: configs/experiment_hhar_f1.yaml
+m2_config: configs/m2_hhar_f1.yaml
+seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+protocol_overrides:
+  roles: *id001
+bootstrap_replications: 2000
+bootstrap_seed: 20261113
+min_positive_seed_fraction: 0.8
+max_accuracy_drop: 0.01
+hhar_fold: 1
+reporting_rule: Retain every outcome; no test-driven dataset filtering

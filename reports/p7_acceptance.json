@@ -1,0 +1,51 @@
+{
+  "status": "PASS_P7_SOFTWARE_DEPLOYMENT",
+  "verification_commit": "2eb9bff1b7bb087d15ba6784060eb18a466a92bc",
+  "verification_working_tree_dirty": false,
+  "source_run": "m5-motionsense-five-seed-p2-s42",
+  "source_revision": "ecb9450aef0043f3d63d705c80ab0fb87c8050e6",
+  "model_scope": "MotionSense seed-42 shared INT8 multi-exit backbone with Q15 EEFP-CIC B0/B1/B2/P policy and UART/DWT transport",
+  "firmware_scope": "complete normalized quantized input, three evidence exits, Q15 EEFP router, terminal risk, CIC gate and UART/DWT response",
+  "complete_policy": true,
+  "policy_artifact_hashes": {
+    "policy_data.h": "50ec288a1daf611c0fd45487c17ed83bf65ad7089876fb13035a4f485172c67c",
+    "policy_data.c": "5a03b2b11fba5d734c3e2e5b19c20e7b2e4fa11b96e4b38b4389bce4f907b07a",
+    "fixed_policy.json": "06c555fb4c506ef089424200ea4a59acfa6d32ee47477dbe1ef8306efb345324",
+    "fixed_test_metrics.json": "d35fb7ad6df909d4308877f680e436735cc0dcc060a1680ae00d2465ebc03859"
+  },
+  "host_golden_vectors": 4,
+  "golden_prediction_agreement": 1.0,
+  "stage_reference_max_error": 1,
+  "head_reference_max_error": 1,
+  "quantized_weight_payload_bytes": 3208,
+  "flash_bytes": 10218,
+  "flash_limit_bytes": 65536,
+  "static_sram_bytes": 2869,
+  "sram_limit_bytes": 20480,
+  "reserved_stack_bytes": 2048,
+  "stack_high_water": "NOT_MEASURED",
+  "elf_machine": "ARM",
+  "elf_abi": "EABI5 soft-float",
+  "target_attributes_status": "NOT_AVAILABLE",
+  "hardware": {
+    "board": "STM32F103C8T6",
+    "connected": false,
+    "programmed": "NOT_MEASURED",
+    "golden_vectors_on_device": "NOT_MEASURED",
+    "latency": "NOT_MEASURED",
+    "cycles": "NOT_MEASURED",
+    "energy": "NOT_MEASURED"
+  },
+  "hashes": {
+    "model_manifest": "84d56815c60f584f7f55d70787f97a62a20ab72f7fad8ddac4e4382d63234f82",
+    "model_data_h": "f3cf663c60157dcd04b4a4bc3b485df2afd160a30f7c9ba3dd66b3ab6aa94262",
+    "model_data_c": "ddd442472cf9baa4c1f4a1c4d60df87bf3a2bccfbbf96682ecf87ecd51f0ba83",
+    "golden_data_h": "f1fca446f24eab64b5ea6c1501745ef89b464605c5956fa50af7aca405c8ccec",
+    "golden_data_c": "22709ec0d8f5c8f7ef7a5a8867ba788dd1a7d47818b4daf2a366559b2a71da55",
+    "firmware_elf": "ad227d490fc4c91c1dd04f53f045406381471a0d61521fe88edff7ae8090c07f",
+    "firmware_bin": "e13d29ca60e95b3ef106e6db1ea02de5e2490f0fb32b33e3b61a3cffba85bb89",
+    "firmware_prebuilt_bin": "e13d29ca60e95b3ef106e6db1ea02de5e2490f0fb32b33e3b61a3cffba85bb89",
+    "firmware_prebuilt_manifest": "16884d281cff581ad25f39c4a88b580e92c4c5fd4333fb87401b2f64ce92523b",
+    "official_source_audit": "7e00a4300343036e35ea3ebcfd17a7718e8195e3ed396454f96419cb969881d2"
+  }
+}

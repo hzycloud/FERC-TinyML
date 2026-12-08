@@ -1,0 +1,121 @@
+{
+  "status": "PASS_STM32_INDEPENDENT_FULL_REPLAY_ENERGY_NOT_MEASURED",
+  "date_local": "2026-11-12",
+  "energy": "NOT_MEASURED",
+  "source_commit": "efe3f4a78c72efa5f48c3ecf75785be7dc29b005",
+  "working_tree_dirty_at_run": false,
+  "board": "STM32F103C8T6",
+  "firmware": {
+    "binary_sha256": "499a50e0e81c1aec1b37b279c64f90929bbf6b483069e94a3bf98ebf607c9f38",
+    "elf_sha256": "f3f41817ae87fb99244ce1044fcced337dcb5a4e1707c30e8274e25057e63579",
+    "flash_bytes": 11622,
+    "static_sram_bytes": 2873,
+    "reserved_stack_bytes": 2048,
+    "program_verify": "PASS_OPENOCD_VERIFIED_OK",
+    "preprogram_flash_backup_sha256": "e6d15324f4d70ae002e681b6b44ac23afdb63f48f2b3cbfe902572fdb247e3c0"
+  },
+  "replay": {
+    "windows": 4698,
+    "modes": ["B0", "B1", "B2", "P", "full"],
+    "measurements": 23490,
+    "completed": 23490,
+    "warmups": 100,
+    "decision_parity": "PASS",
+    "mismatches": 0,
+    "clock_hz": 72000000,
+    "stack_high_water_max_bytes": 684,
+    "raw_csv_sha256": "abcbae816a453b5a0a2c47aa8de6c6e0cb74d332c5ac9e0532fdbb1b276d41bd"
+  },
+  "metrics": {
+    "B0": {
+      "coverage": 1.0,
+      "selective_risk": 0.13771817794806301,
+      "mean_cycles": 1286333.7669220944,
+      "p95_cycles": 2900509.75,
+      "mean_latency_ms_nominal": 17.865746762806868,
+      "p95_latency_ms_nominal": 40.28485763888889
+    },
+    "B1": {
+      "coverage": 1.0,
+      "selective_risk": 0.13495104299702002,
+      "mean_cycles": 1371868.0110685397,
+      "p95_cycles": 3090229.2,
+      "mean_latency_ms_nominal": 19.053722375951942,
+      "p95_latency_ms_nominal": 42.91985
+    },
+    "B2": {
+      "coverage": 0.8397190293742018,
+      "selective_risk": 0.0697084917617237,
+      "mean_cycles": 1361039.251596424,
+      "p95_cycles": 2972664.4,
+      "mean_latency_ms_nominal": 18.90332293883922,
+      "p95_latency_ms_nominal": 41.28700555555557
+    },
+    "P": {
+      "coverage": 0.8463175819497658,
+      "selective_risk": 0.07595573440643863,
+      "mean_cycles": 1374441.2788420604,
+      "p95_cycles": 3092800.8,
+      "mean_latency_ms_nominal": 19.08946220613973,
+      "p95_latency_ms_nominal": 42.95556666666667
+    },
+    "full": {
+      "coverage": 1.0,
+      "selective_risk": 0.1500638569604087,
+      "mean_cycles": 2839882.525117071,
+      "p95_cycles": 2852637.15,
+      "mean_latency_ms_nominal": 39.442812848848206,
+      "p95_latency_ms_nominal": 39.619960416666665
+    }
+  },
+  "interpretation": {
+    "P_vs_B2_mean_cycles_percent": 0.9846907229101864,
+    "P_vs_B2_p95_cycles_percent": 4.041371101292168,
+    "P_vs_full_mean_cycles_percent": -51.60217837583262,
+    "P_coverage_minus_B2": 0.006598552575564,
+    "P_selective_risk_minus_B2": 0.006247242644714926,
+    "claim": "P does not improve matched latency versus B2 or B0 in this device replay. P reduces mean execution versus full, while its coverage and selective risk are descriptive on dependent test windows."
+  },
+  "limitations": [
+    "UART receive/transmit and host preprocessing are outside the DWT interval.",
+    "Milliseconds are derived from the MCU-reported 72 MHz clock, not oscilloscope timing.",
+    "This is a frozen normalized/quantized replay, not real-time raw-IMU HAR.",
+    "The 4,698 windows are dependent; this is not a new independent accuracy study.",
+    "Energy is NOT_MEASURED because current calibration was skipped.",
+    "No battery-lifetime or statistical risk guarantee is claimed."
+  ],
+  "artifacts": {
+    "build_report": {
+      "path": "reports/stm32_selected_build.json",
+      "sha256": "41038ce2d509206f51d55ee16397cbd1f66aaeb52252ffa8a916a2ab18becb51"
+    },
+    "prepared_replay": {
+      "path": "reports/selected_replay.json",
+      "sha256": "55a7ceb9d422557e33b7e179fc949f2069692bcd4fd576e9764038fcd04c654b"
+    },
+    "deploy_report": {
+      "path": "reports/stm32_selected_deploy.json",
+      "sha256": "21ac04f927a79ed5e98e2843eeb65e59acbdbcc010343cb48852bf5142a97f3b"
+    },
+    "device_replay": {
+      "path": "reports/stm32_selected_device_replay.json",
+      "sha256": "a6391a31f805f7a3c5f1218946ba53aa5ed9d0cdc484ba839256e410775f2679"
+    },
+    "raw_csv": {
+      "path": "results/selected-replay/device-selected-responses.csv",
+      "sha256": "abcbae816a453b5a0a2c47aa8de6c6e0cb74d332c5ac9e0532fdbb1b276d41bd"
+    },
+    "replay_log": {
+      "path": "reports/p7_selected_replay_logs/full-replay.log",
+      "sha256": "91f7f110d34b7830f59096299bf72e2c50c11a3131e5196370f8df9a7237d031"
+    },
+    "tests_log": {
+      "path": "reports/p7_selected_replay_logs/full-tests.log",
+      "sha256": "65aec550edddc037c9bac018c0354441413643e7f5d4ee33e107876d972526c0"
+    },
+    "p8_log": {
+      "path": "reports/p7_selected_replay_logs/p8-check.log",
+      "sha256": "aca9fe04d8ec8c57876983aba6a43e18500f0c43f33e55a206408aeebc0b96fd"
+    }
+  }
+}

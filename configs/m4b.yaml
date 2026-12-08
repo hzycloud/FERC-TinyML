@@ -1,0 +1,11 @@
+dataset: uci_har
+seeds: [42, 43, 44, 45, 46]
+m2_config: configs/m2.yaml
+protocol_overrides:
+  corrector_target: cost_adjusted
+  cost_weights: [0.50, 1.00, 2.00, 4.00]
+backbone_prefix: m3-uci-five-seed
+bootstrap_replications: 2000
+bootstrap_seed: 20261105
+min_positive_seed_fraction: 0.80
+max_accuracy_drop: 0.01

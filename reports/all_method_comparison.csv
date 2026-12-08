@@ -1,0 +1,9 @@
+category,method,accuracy,acceptance_rate,selective_risk,mean_macs,p_minus_accuracy_pp,p_minus_acceptance_pp,p_risk_reduction_pp,relative_risk_reduction_percent,p_minus_macs_percent
+full_depth,Full-depth,0.8447,1.0000,0.1553,74384.00,-0.19,-19.33,8.17,52.60,-57.15
+heuristic_early_exit,BranchyNet adaptation,0.8257,1.0000,0.1743,28062.07,1.72,-19.33,10.07,57.79,13.58
+coverage_constrained_selection,SelectiveNet-style adaptation,0.8447,0.8291,0.1338,74528.00,-0.19,-2.24,6.02,44.98,-57.23
+cost_aware_failure_prediction,EEFP correction,0.8428,1.0000,0.1572,31873.78,0.00,-19.33,8.36,53.18,0.00
+post_hoc_risk_control,SGR,0.8447,0.9354,0.1225,74528.00,-0.19,-12.87,4.90,39.95,-57.23
+internal_ablation,B0,0.8384,1.0000,0.1616,33288.41,0.44,-19.33,8.80,54.45,-4.25
+internal_ablation,B1,0.8428,1.0000,0.1572,31873.78,0.00,-19.33,8.36,53.18,0.00
+complete_method,P (project),0.8428,0.8067,0.0736,31873.78,0.00,0.00,0.00,0.00,0.00

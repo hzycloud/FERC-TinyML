@@ -1,0 +1,32 @@
+{
+  "protocol": "P15_FINAL_OPTIMIZATION_V1",
+  "dataset": "motionsense",
+  "seeds": [42, 43, 44, 45, 46],
+  "hardware_seed": 42,
+  "risk": 0.10,
+  "delta": 0.05,
+  "ridge": [0.1, 1.0],
+  "lambda": [0.0, 0.05],
+  "conservative_margin": [0.02, 0.05],
+  "quantiles": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "families": ["P15-Control", "P15-A", "P15-B", "P15-C", "P15-Final"],
+  "policy_candidates_per_seed": 24,
+  "fitted_weight_sets_per_seed": 4,
+  "acceptance_targets": [0.5, 0.75],
+  "risk_targets": [0.05, 0.10],
+  "profile_inputs": 32,
+  "profile_repetitions": 3,
+  "profile_warmup_inputs": 4,
+  "profile_role": "router_fit",
+  "last_optimization_round": true,
+  "new_independent_final_data": "BLOCKED",
+  "test_scope": "EXPLORATORY_ALREADY_EXPOSED",
+  "absolute_energy": "NOT_ESTABLISHED",
+  "source_manifest_sha256": {
+    "results/m5-motionsense-five-seed-m2-s42/manifest.json": "c49ad85f492a4a493a02fc5271a2c9000c48ff90e591aa17d49c1902e072cb21",
+    "results/m5-motionsense-five-seed-m2-s43/manifest.json": "fdaacca987a17c6c34d2cf295ca2dbf4302df0d69dd6b768a5f97074d46fd8b5",
+    "results/m5-motionsense-five-seed-m2-s44/manifest.json": "7e9731cfb6e3a5ca8d58adde249554fde2e0907c1b441d57f41431a3ae01021f",
+    "results/m5-motionsense-five-seed-m2-s45/manifest.json": "cfa3825ee159555a0f17716eb6cafa3e179390d4bfc8bc9c445774bd28a4b1fb",
+    "results/m5-motionsense-five-seed-m2-s46/manifest.json": "23c1dbd2f6897606027c424839a39126c8d8738f94747af309137250be18a112"
+  }
+}

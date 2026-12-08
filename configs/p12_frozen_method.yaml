@@ -1,0 +1,71 @@
+schema: ferc.p12.frozen_method.v1
+status: FROZEN_ENGINEERING_CANDIDATE
+paper_title_zh: 面向资源受限微控制器的失败感知早退与风险校准选择性推理方法
+formal_candidate: P-old
+reference_dataset: MotionSense
+reference_seed: 42
+reference_roles:
+  train: [2, 3, 5, 9, 12, 14, 15, 22, 23]
+  router_fit: [8, 18]
+  pilot: [7, 24]
+  model_select: [4, 11]
+  cp_cal: [1, 21]
+  cic_cal: [6, 13]
+  test: [10, 16, 17, 19, 20]
+backbone:
+  architecture: shared_three_exit_temporal_cnn
+  in_channels: 9
+  channels: [8, 16, 24]
+  classes: 6
+  window: 128
+  quantization: qint8_weights_quint8_activations
+  exits: [0, 1, 2]
+  terminal_head_output_scale_q15: [4273, 13510, 52610]
+router:
+  name: EEFP-inspired-cost-aware-adaptation
+  features: 9
+  nonterminal_heads: 2
+  parameters: 20
+  correction_scale_q15: 8192
+  base_route_threshold_q15: 16384
+  corrected_route_threshold_q15: 19661
+risk_model:
+  type: learned_terminal_error_risk
+  features: 9
+  exit_one_hot: 3
+  parameters: 13
+cic:
+  method: cp
+  risk: 0.10
+  delta: 0.05
+  threshold_order: strictly_increasing_pilot_quantiles_0.1_to_0.9
+  stopping: first_failure_then_null
+  base_threshold_logit_q15: 25091
+  corrected_threshold_logit_q15: 23883
+budgets:
+  per_sample_macs: 74528
+  development_mean_macs_limit: 43664
+  flash_bytes: 65536
+  sram_bytes: 20480
+  reserved_stack_bytes: 2048
+selection:
+  router_fit_role: router_fit
+  model_select_role: model_select
+  calibration_role: cic_cal
+  final_test_role: test
+  frozen_before_test: true
+  final_test_used_for_selection: false
+statistics:
+  har_window_iid_claim: false
+  risk_certificate_applicable_to_har: false
+hardware:
+  target: STM32F103C8T6
+  architecture: Cortex-M3
+  nominal_clock_hz: 72000000
+  hardware_fpu: false
+  energy: NOT_MEASURED
+known_limitations:
+  - P-old is an engineering reference candidate, not a demonstrated superior method.
+  - No unexposed final subject cohort is available.
+  - HAR windows are dependent and the CIC bound is not a strict IID deployment guarantee.
+  - Energy remains NOT_MEASURED without calibrated current instrumentation.

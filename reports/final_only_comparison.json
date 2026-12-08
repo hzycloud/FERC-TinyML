@@ -1,0 +1,302 @@
+{
+  "status": "PASS_FINAL_ONLY_COMPARISON",
+  "dataset": "motionsense",
+  "scope": "Post hoc same-backbone final-only inference ablation; weights trained jointly with early exits, no separate single-exit training",
+  "source_commit": "9c48e3824416b40d3ed29cdb84d64f975b0491e3",
+  "working_tree_dirty": false,
+  "training_and_policy_commit": "ecb9450aef0043f3d63d705c80ab0fb87c8050e6",
+  "command": [
+    "scripts/compare_final_only.py",
+    "--output",
+    "results/final-only-motionsense"
+  ],
+  "batch_size": 256,
+  "threads": 2,
+  "python": "3.13.15",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "backend": "onednn",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "test_subjects": [
+    10,
+    16,
+    17,
+    19,
+    20
+  ],
+  "unique_test_windows": 4698,
+  "test_evaluations": 23490,
+  "variant_means": {
+    "full": {
+      "accuracy": 0.8447424435930182,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.1552575564069817,
+      "mean_accounted_macs": 74384.0
+    },
+    "B0": {
+      "accuracy": 0.8384418901660282,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.1615581098339719,
+      "mean_accounted_macs": 33288.40527884207
+    },
+    "B1": {
+      "accuracy": 0.8428267347807579,
+      "acceptance_rate": 1.0,
+      "selective_risk": 0.15717326521924221,
+      "mean_accounted_macs": 31873.779650915287
+    },
+    "B2": {
+      "accuracy": 0.8384418901660282,
+      "acceptance_rate": 0.7956151553852703,
+      "selective_risk": 0.07074892083608539,
+      "mean_accounted_macs": 33288.40527884207
+    },
+    "P": {
+      "accuracy": 0.8428267347807579,
+      "acceptance_rate": 0.8066836951894423,
+      "selective_risk": 0.07358800115608304,
+      "mean_accounted_macs": 31873.779650915287
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "windows": 4698,
+      "metrics": {
+        "full": {
+          "accuracy": 0.8499361430395913,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1500638569604087,
+          "mean_accounted_macs": 74384
+        },
+        "B0": {
+          "accuracy": 0.8627075351213283,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.13729246487867178,
+          "mean_accounted_macs": 32401.50872711792
+        },
+        "B1": {
+          "accuracy": 0.86504895700298,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.13495104299702002,
+          "mean_accounted_macs": 32207.256917837378
+        },
+        "B2": {
+          "accuracy": 0.8627075351213283,
+          "acceptance_rate": 0.845679012345679,
+          "selective_risk": 0.07223760382582431,
+          "mean_accounted_macs": 32401.50872711792
+        },
+        "P": {
+          "accuracy": 0.86504895700298,
+          "acceptance_rate": 0.848446147296722,
+          "selective_risk": 0.07802308078273959,
+          "mean_accounted_macs": 32207.256917837378
+        },
+        "P_vs_full": {
+          "accuracy_difference": 0.015112813963388705,
+          "mac_reduction_fraction": 0.5670136465121884
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "windows": 4698,
+      "metrics": {
+        "full": {
+          "accuracy": 0.8533418475947212,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1466581524052788,
+          "mean_accounted_macs": 74384
+        },
+        "B0": {
+          "accuracy": 0.8624946785866326,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.13750532141336738,
+          "mean_accounted_macs": 36963.00383141763
+        },
+        "B1": {
+          "accuracy": 0.8690932311621967,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.13090676883780333,
+          "mean_accounted_macs": 35114.14665815241
+        },
+        "B2": {
+          "accuracy": 0.8624946785866326,
+          "acceptance_rate": 0.8222647935291614,
+          "selective_risk": 0.06601087237898007,
+          "mean_accounted_macs": 36963.00383141763
+        },
+        "P": {
+          "accuracy": 0.8690932311621967,
+          "acceptance_rate": 0.832907620263942,
+          "selective_risk": 0.07078967544083824,
+          "mean_accounted_macs": 35114.14665815241
+        },
+        "P_vs_full": {
+          "accuracy_difference": 0.01575138356747552,
+          "mac_reduction_fraction": 0.5279341436578779
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "windows": 4698,
+      "metrics": {
+        "full": {
+          "accuracy": 0.8614303959131545,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1385696040868455,
+          "mean_accounted_macs": 74384
+        },
+        "B0": {
+          "accuracy": 0.8092805449127288,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.19071945508727117,
+          "mean_accounted_macs": 26723.18092805449
+        },
+        "B1": {
+          "accuracy": 0.8090676883780332,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1909323116219668,
+          "mean_accounted_macs": 26387.45381013197
+        },
+        "B2": {
+          "accuracy": 0.8092805449127288,
+          "acceptance_rate": 0.6492124308216263,
+          "selective_risk": 0.03409836065573771,
+          "mean_accounted_macs": 26723.18092805449
+        },
+        "P": {
+          "accuracy": 0.8090676883780332,
+          "acceptance_rate": 0.6483610046828437,
+          "selective_risk": 0.03479973736047275,
+          "mean_accounted_macs": 26387.45381013197
+        },
+        "P_vs_full": {
+          "accuracy_difference": -0.05236270753512129,
+          "mac_reduction_fraction": 0.6452536323654016
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "windows": 4698,
+      "metrics": {
+        "full": {
+          "accuracy": 0.8414218816517667,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.15857811834823332,
+          "mean_accounted_macs": 74384
+        },
+        "B0": {
+          "accuracy": 0.8333333333333334,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.16666666666666666,
+          "mean_accounted_macs": 33647.54363558961
+        },
+        "B1": {
+          "accuracy": 0.8331204767986378,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1668795232013623,
+          "mean_accounted_macs": 33975.11834823329
+        },
+        "B2": {
+          "accuracy": 0.8333333333333334,
+          "acceptance_rate": 0.8463175819497658,
+          "selective_risk": 0.0925553319919517,
+          "mean_accounted_macs": 33647.54363558961
+        },
+        "P": {
+          "accuracy": 0.8331204767986378,
+          "acceptance_rate": 0.8569604086845466,
+          "selective_risk": 0.09885742672627919,
+          "mean_accounted_macs": 33975.11834823329
+        },
+        "P_vs_full": {
+          "accuracy_difference": -0.008301404853128913,
+          "mac_reduction_fraction": 0.5432469570306344
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "windows": 4698,
+      "metrics": {
+        "full": {
+          "accuracy": 0.8175819497658579,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.18241805023414215,
+          "mean_accounted_macs": 74384
+        },
+        "B0": {
+          "accuracy": 0.8243933588761175,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.1756066411238825,
+          "mean_accounted_macs": 36706.78927203065
+        },
+        "B1": {
+          "accuracy": 0.8378033205619413,
+          "acceptance_rate": 1.0,
+          "selective_risk": 0.16219667943805874,
+          "mean_accounted_macs": 31684.92252022137
+        },
+        "B2": {
+          "accuracy": 0.8243933588761175,
+          "acceptance_rate": 0.8146019582801192,
+          "selective_risk": 0.08884243532793311,
+          "mean_accounted_macs": 36706.78927203065
+        },
+        "P": {
+          "accuracy": 0.8378033205619413,
+          "acceptance_rate": 0.8467432950191571,
+          "selective_risk": 0.08547008547008547,
+          "mean_accounted_macs": 31684.92252022137
+        },
+        "P_vs_full": {
+          "accuracy_difference": 0.020221370796083438,
+          "mac_reduction_fraction": 0.5740357802723519
+        }
+      }
+    }
+  ],
+  "P_vs_full": {
+    "accuracy_difference": -0.0019157088122603305,
+    "mac_reduction_fraction": 0.5714968319676907
+  },
+  "cost_scope": "Analytic convolution/dense MACs plus archived EEFP linear routing MACs; excludes pooling, nonlinear features, terminal-risk scoring, preprocessing and transport. Not latency or energy.",
+  "aggregation": "Arithmetic mean over all five seeds; shared dependent test windows. Baseline all-input error and P accepted-only error concern different subsets.",
+  "original_stability_status": "FAIL_M5_MOTIONSENSE_STABILITY",
+  "risk_certificate": false,
+  "new_fitting_or_selection": false,
+  "matched_single_exit_mcu_latency": "NOT_MEASURED",
+  "energy": "NOT_MEASURED",
+  "input_sha256": {
+    "results\\m5-motionsense-five-seed\\manifest.json": "2b95e51ed36dcd40d4762700e83751c678cd9c52e98a92625080a3b6572a4a11",
+    "results\\m5-motionsense-five-seed-p2-s42\\manifest.json": "9ea51bb768396ec824e51ddf538a51ffb7882ae5ca412233ff9825a4140fbe3d",
+    "results\\m5-motionsense-five-seed-m2-s42\\manifest.json": "c49ad85f492a4a493a02fc5271a2c9000c48ff90e591aa17d49c1902e072cb21",
+    "results\\m5-motionsense-five-seed-p2-s43\\manifest.json": "dd03a82403e3e286869448b016bb1ce5ee9a806e85e3f3200026bf74812ce70b",
+    "results\\m5-motionsense-five-seed-m2-s43\\manifest.json": "fdaacca987a17c6c34d2cf295ca2dbf4302df0d69dd6b768a5f97074d46fd8b5",
+    "results\\m5-motionsense-five-seed-p2-s44\\manifest.json": "eb4fa3e6a0a2d33a6f5ec40c57ee39ec8d488c7ffbbff9b8411fc26550630041",
+    "results\\m5-motionsense-five-seed-m2-s44\\manifest.json": "7e9731cfb6e3a5ca8d58adde249554fde2e0907c1b441d57f41431a3ae01021f",
+    "results\\m5-motionsense-five-seed-p2-s45\\manifest.json": "bf9dea5e3ad9f4b7504b44161d6cc2384e132cc7c36d950cbba0630e3c0e049c",
+    "results\\m5-motionsense-five-seed-m2-s45\\manifest.json": "cfa3825ee159555a0f17716eb6cafa3e179390d4bfc8bc9c445774bd28a4b1fb",
+    "results\\m5-motionsense-five-seed-p2-s46\\manifest.json": "b0a381771624a44c766edc20433308597378e8b0b2d5f6f4fee4bed7e7399ef9",
+    "results\\m5-motionsense-five-seed-m2-s46\\manifest.json": "23c1dbd2f6897606027c424839a39126c8d8738f94747af309137250be18a112",
+    "data\\prepared\\motionsense\\windows.npz": "053ca01734ec26aebf33e49fb8653a8ba2548af731c51326e0fe4ead7bbc2eb8",
+    "data\\prepared\\motionsense\\manifest.json": "241c6c2b775e1369aa44fb46d94c28bd4e53a236a4d78ddf326b33e85f21cf3e"
+  },
+  "prediction_sha256": {
+    "predictions-s42.npz": "863ee8072d7c5798a796978437bef917595f176cec3818066cca6016c198facf",
+    "predictions-s43.npz": "b3eb0550cf57db6912c9bd1a665c588679cc9cec6840e9db348ec63ff834266b",
+    "predictions-s44.npz": "87e4ab65aba3f402c6bed21154f1909b1ce22a7e6a4ac96b19b6fda516511ac5",
+    "predictions-s45.npz": "5d53416472db5b7cac3f6d4276d38f01b01ba8ad86edff0e7b7142bd505fe858",
+    "predictions-s46.npz": "088ba54ffabf029f4fdeded2cce1dfc0249083875bebc8cef528062ae91df976"
+  }
+}
